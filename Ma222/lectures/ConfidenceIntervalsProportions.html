@@ -318,9 +318,9 @@ E = z^* \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}
 </span></p>
 <ul>
 <li><span class="math inline">z^*</span> comes from the <strong>confidence level</strong></li>
-<li><span class="math inline">\sqrt{\dfrac{\hat{p}(1-\hat{p})}{n}}</span> is the <strong>standard deviation</strong> of the <span class="math inline">\hat{p}</span>-distribution</li>
+<li><span class="math inline">\sqrt{\dfrac{\hat{p}(1-\hat{p})}{n}}</span> is the <strong>standard error</strong></li>
 </ul>
-<p>It looks like last time, but with <span class="math inline">\hat{p}</span> in place of <span class="math inline">p</span>, since we do not know <span class="math inline">p</span>.</p>
+<p>The standard error looks like last time’s standard deviation, but with <span class="math inline">\hat{p}</span> in place of <span class="math inline">p</span>, since we do not know <span class="math inline">p</span>.</p>
 </section>
 <section id="critical-value-z" class="slide level2">
 <h2>Critical Value <span class="math inline">z^*</span></h2>
@@ -348,13 +348,18 @@ E = z^* \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}
 </tbody>
 </table>
 <p>Higher confidence means a <strong>bigger</strong> <span class="math inline">z^*</span>.</p>
+<p>In Excel:</p>
+<pre><code>z* = NORMSINV((1 + confidence) / 2)</code></pre>
+<p>In Excel:</p>
+<pre><code>z* = NORMSINV((1 + confidence level) / 2)</code></pre>
 </section>
 <section id="steps-for-a-confidence-interval" class="slide level2">
 <h2>Steps for a Confidence Interval</h2>
 <ol type="1">
-<li>Find <span class="math inline">n</span> and <span class="math inline">\hat{p} = \dfrac{\text{count}}{n}</span></li>
+<li>Find <span class="math inline">\hat{p} = \dfrac{\text{count}}{n}</span></li>
+<li>Find the standard error <span class="math inline">\sqrt{\dfrac{\hat{p}(1-\hat{p})}{n}}</span></li>
 <li>Find <span class="math inline">z^*</span> for the confidence level</li>
-<li>Find the margin of error <span class="math inline">E = z^* \sqrt{\dfrac{\hat{p}(1-\hat{p})}{n}}</span></li>
+<li>Find the margin of error <span class="math inline">E = z^* \times \text{standard error}</span></li>
 <li>The interval is <span class="math inline">(\hat{p} - E, \; \hat{p} + E)</span></li>
 </ol>
 </section>

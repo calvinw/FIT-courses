@@ -215,9 +215,9 @@ E = z^* \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}
 $$
 
 - $z^*$ comes from the **confidence level**
-- $\sqrt{\dfrac{\hat{p}(1-\hat{p})}{n}}$ is the **standard deviation** of the $\hat{p}$-distribution
+- $\sqrt{\dfrac{\hat{p}(1-\hat{p})}{n}}$ is the **standard error**
 
-It looks like last time, but with $\hat{p}$ in place of $p$, since we do not know $p$.
+The standard error looks like last time's standard deviation, but with $\hat{p}$ in place of $p$, since we do not know $p$.
 
 ## Critical Value $z^*$
 
@@ -229,12 +229,25 @@ Each confidence level has a number called the **critical value** $z^*$:
 
 Higher confidence means a **bigger** $z^*$.
 
+In Excel:
+
+```
+z* = NORMSINV((1 + confidence) / 2)
+```
+
+In Excel:
+
+```
+z* = NORMSINV((1 + confidence level) / 2)
+```
+
 ## Steps for a Confidence Interval
 
-1. Find $n$ and $\hat{p} = \dfrac{\text{count}}{n}$
-2. Find $z^*$ for the confidence level
-3. Find the margin of error $E = z^* \sqrt{\dfrac{\hat{p}(1-\hat{p})}{n}}$
-4. The interval is $(\hat{p} - E, \; \hat{p} + E)$
+1. Find $\hat{p} = \dfrac{\text{count}}{n}$
+2. Find the standard error $\sqrt{\dfrac{\hat{p}(1-\hat{p})}{n}}$
+3. Find $z^*$ for the confidence level
+4. Find the margin of error $E = z^* \times \text{standard error}$
+5. The interval is $(\hat{p} - E, \; \hat{p} + E)$
 
 ## Example 1: A 95% Confidence Interval
 

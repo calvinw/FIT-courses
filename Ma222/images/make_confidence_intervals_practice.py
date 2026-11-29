@@ -64,6 +64,17 @@ PROBLEMS = [
 ]
 
 
+# Written out under the picture on every sheet
+FORMULAS = [
+    ("phat", "count / n"),
+    ("stderr", "SQRT(phat * (1 - phat) / n)"),
+    ("z*", "NORMSINV((1 + confidence) / 2)"),
+    ("E", "z* * stderr"),
+    ("phat - E", "phat - E"),
+    ("phat + E", "phat + E"),
+]
+
+
 def pct(v):
     """A proportion as a whole percent, rounding halves up as Excel does (0.795 -> 80)."""
     return math.floor(v * 100 + 0.5 + 1e-9)
@@ -92,37 +103,40 @@ def build(with_answers):
         ws["B3"] = count
         ws["A4"] = "n"
         ws["B4"] = n
-        ws["A5"] = "confidence level"
+        ws["A5"] = "confidence"
         ws["B5"] = level
-        ws["B5"].number_format = "0%"
+        ws["B5"].number_format = "0.00"
         for c in ("B3", "B4", "B5"):
             ws[c].font = BOLD
         ws["H3"] = situation
-        ws["H4"] = "We do not know p, the proportion for the whole population. We use the sample proportion p-hat to estimate it."
+        ws["H4"] = "We do not know p, the proportion for the whole population. We use the sample proportion phat to estimate it."
         ws["A7"] = "Calculations here"
         ws["H8"] = question
         ws["H8"].font = BOLD
         ws.add_image(Image(png(svg_a if with_answers else svg_q)), "H10")
+        ws.column_dimensions["I"].width = 34
+        ws["H20"] = "Formulas:"
+        ws["H20"].font = BOLD
+        for i, (label, formula) in enumerate(FORMULAS):
+            ws[f"H{21 + i}"] = label
+            ws[f"I{21 + i}"] = formula
         if with_answers:
             rows = [
-                ("p-hat", "=B3/B4", "0.000"),
-                ("n * p-hat", "=B4*C8", "0"),
-                ("n * (1 - p-hat)", "=B4*(1-C8)", "0"),
+                ("phat", "=B3/B4", "0.000"),
+                ("stderr", "=SQRT(C8*(1-C8)/B4)", "0.0000000"),
                 ("z*", "=NORMSINV((1+B5)/2)", "0.000"),
-                ("stdev", "=SQRT(C8*(1-C8)/B4)", "0.0000000"),
-                ("E", "=ROUND(C11*C12,3)", "0.000"),
-                ("p-hat - E", "=C8-C13", "0.000"),
-                ("p-hat + E", "=C8+C13", "0.000"),
+                ("E", "=ROUND(C10*C9,3)", "0.000"),
+                ("phat - E", "=C8-C11", "0.000"),
+                ("phat + E", "=C8+C11", "0.000"),
             ]
             for i, (label, formula, fmt) in enumerate(rows):
                 r = 8 + i
                 ws[f"B{r}"] = label
                 ws[f"C{r}"] = formula
                 ws[f"C{r}"].number_format = fmt
-            ws["D9"] = '=IF(AND(C9>5,C10>5),"both more than 5","too small")'
-            ws["D14"] = '="or about "&TEXT(C14,"0%")'
-            ws["D15"] = '="or about "&TEXT(C15,"0%")'
-            for c in ("D14", "D15"):
+            ws["D12"] = '="or about "&TEXT(C12,"0%")'
+            ws["D13"] = '="or about "&TEXT(C13,"0%")'
+            for c in ("D12", "D13"):
                 ws[c].font = BOLD
 
             # The slides' answer: z* from the table, E rounded to 3 places
@@ -137,8 +151,8 @@ def build(with_answers):
                     f"{pct(lo)}% and {pct(hi)}%. That is the proportion of all {who}.")
             if sheet.startswith("Ex 4"):
                 text += " 40% is not in the interval, so the store is probably overestimating."
-            ws["H20"] = text
-            ws["H20"].font = BOLD
+            ws["H28"] = text
+            ws["H28"].font = BOLD
             print(f"{sheet}: {text}")
     name = "ConfidenceIntervalsPractice" + ("-Answers" if with_answers else "") + ".xlsx"
     wb.save(os.path.join(DATA, name))
