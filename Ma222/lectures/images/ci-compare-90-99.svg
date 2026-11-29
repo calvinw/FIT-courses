@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" font-family="sans-serif">
+<rect width="900" height="250" fill="white"/>
+<line x1="190" y1="200" x2="870" y2="200" stroke="#333" stroke-width="2"/>
+<line x1="530.0" y1="20" x2="530.0" y2="200" stroke="#1f5fa8" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="200.0" y1="194" x2="200.0" y2="206" stroke="#333" stroke-width="2"/>
+<text x="200.0" y="230" font-size="20" text-anchor="middle" fill="#1f5fa8">0.25</text>
+<line x1="310.0" y1="194" x2="310.0" y2="206" stroke="#333" stroke-width="2"/>
+<text x="310.0" y="230" font-size="20" text-anchor="middle" fill="#1f5fa8">0.30</text>
+<line x1="420.0" y1="194" x2="420.0" y2="206" stroke="#333" stroke-width="2"/>
+<text x="420.0" y="230" font-size="20" text-anchor="middle" fill="#1f5fa8">0.35</text>
+<line x1="530.0" y1="194" x2="530.0" y2="206" stroke="#333" stroke-width="2"/>
+<text x="530.0" y="230" font-size="20" text-anchor="middle" fill="#1f5fa8">0.40</text>
+<line x1="640.0" y1="194" x2="640.0" y2="206" stroke="#333" stroke-width="2"/>
+<text x="640.0" y="230" font-size="20" text-anchor="middle" fill="#1f5fa8">0.45</text>
+<line x1="750.0" y1="194" x2="750.0" y2="206" stroke="#333" stroke-width="2"/>
+<text x="750.0" y="230" font-size="20" text-anchor="middle" fill="#1f5fa8">0.50</text>
+<text x="20" y="48" font-size="24" font-weight="bold" fill="#333">90%</text>
+<rect x="371.6" y="26" width="316.8" height="28" fill="#9ab8de" stroke="#333" stroke-width="2"/>
+<circle cx="530.0" cy="40" r="6" fill="#1f5fa8"/>
+<text x="371.6" y="80" font-size="18" font-weight="bold" text-anchor="middle" fill="#b5121b">0.328</text>
+<text x="688.4" y="80" font-size="18" font-weight="bold" text-anchor="middle" fill="#b5121b">0.472</text>
+<text x="20" y="138" font-size="24" font-weight="bold" fill="#333">99%</text>
+<rect x="281.4" y="116" width="497.2" height="28" fill="#9ab8de" stroke="#333" stroke-width="2"/>
+<circle cx="530.0" cy="130" r="6" fill="#1f5fa8"/>
+<text x="281.4" y="170" font-size="18" font-weight="bold" text-anchor="middle" fill="#b5121b">0.287</text>
+<text x="778.6" y="170" font-size="18" font-weight="bold" text-anchor="middle" fill="#b5121b">0.513</text>
+</svg>

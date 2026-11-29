@@ -1,0 +1,457 @@
+---
+title: "Confidence Intervals for Proportions"
+author: "Calvin Williamson, Science and Math"
+format:
+  revealjs:
+    theme: default
+    html-math-method: katex
+---
+
+## Where We Are Going
+
+**Problem A:** In a sample of $n = 200$ FIT students, $132$ follow a fashion brand on Instagram.
+
+Find a $95\%$ confidence interval for the proportion of **all** FIT students who follow that brand.
+
+Here
+
+$$
+\hat{p} = \frac{132}{200} = 0.66 \quad \text{(sample proportion)}
+$$
+
+$$
+p = \; ? \quad \text{(population proportion)}
+$$
+
+## Where We Are Going
+
+**Problem A:** We want the two ends of the interval around $\hat{p} = 0.66$:
+
+![](images/ci-problem-A-values.svg)
+
+We are $95\%$ confident that $p$ is between $59\%$ and $73\%$.
+
+## Where We Are Going
+
+**Problem B:** In a sample of $n = 150$ online shoppers, $45$ left items in their cart without buying.
+
+Find a $90\%$ confidence interval for the proportion of **all** online shoppers who leave items in their cart.
+
+Here
+
+$$
+\hat{p} = \frac{45}{150} = 0.30 \quad \text{(sample proportion)}
+$$
+
+$$
+p = \; ? \quad \text{(population proportion)}
+$$
+
+## Where We Are Going
+
+**Problem B:** We want the two ends of the interval around $\hat{p} = 0.30$:
+
+![](images/ci-problem-B-values.svg)
+
+We are $90\%$ confident that $p$ is between $24\%$ and $36\%$.
+
+## Where We Are Going
+
+**Problem C:** In a sample of $n = 240$ of a store's customers, $168$ say they are satisfied.
+
+Find a $99\%$ confidence interval for the proportion of **all** the store's customers who are satisfied.
+
+Here
+
+$$
+\hat{p} = \frac{168}{240} = 0.70 \quad \text{(sample proportion)}
+$$
+
+$$
+p = \; ? \quad \text{(population proportion)}
+$$
+
+## Where We Are Going
+
+**Problem C:** We want the two ends of the interval around $\hat{p} = 0.70$:
+
+![](images/ci-problem-C-values.svg)
+
+We are $99\%$ confident that $p$ is between $62\%$ and $78\%$.
+
+## Where We Are Going
+
+**Problem D:** In a sample of $n = 120$ visitors to a store's website, $36$ bought something.
+
+Find a $95\%$ confidence interval for the proportion of **all** website visitors who buy something.
+
+Here
+
+$$
+\hat{p} = \frac{36}{120} = 0.30 \quad \text{(sample proportion)}
+$$
+
+$$
+p = \; ? \quad \text{(population proportion)}
+$$
+
+## Where We Are Going
+
+**Problem D:** We want the two ends of the interval around $\hat{p} = 0.30$:
+
+![](images/ci-problem-D-values.svg)
+
+We are $95\%$ confident that $p$ is between $22\%$ and $38\%$.
+
+## Where We Are Going
+
+**Problem E:** In a sample of $n = 180$ students, $117$ prefer online classes.
+
+Find a $90\%$ confidence interval for the proportion of **all** students who prefer online classes.
+
+Here
+
+$$
+\hat{p} = \frac{117}{180} = 0.65 \quad \text{(sample proportion)}
+$$
+
+$$
+p = \; ? \quad \text{(population proportion)}
+$$
+
+## Where We Are Going
+
+**Problem E:** We want the two ends of the interval around $\hat{p} = 0.65$:
+
+![](images/ci-problem-E-values.svg)
+
+We are $90\%$ confident that $p$ is between $59\%$ and $71\%$.
+
+## Turning It Around
+
+Last time we **knew** the population proportion $p$:
+
+- $65\%$ of students prefer Coke, so $p = 0.65$
+- We asked about the sample proportions $\hat{p}$ we might get
+
+Now we **do not know** $p$. We only have **one sample** and its $\hat{p}$.
+
+We use the statistic $\hat{p}$ to estimate the parameter $p$.
+
+This is called **inferential statistics**.
+
+## Confidence Intervals
+
+We give a **range** of values where we might find $p$:
+
+1. Take a sample and compute $\hat{p}$
+2. Compute a **margin of error** $E$. It says how far $\hat{p}$ might be from $p$
+3. Subtract and add $E$ to get the two ends of the interval
+
+$$
+(\hat{p} - E, \; \hat{p} + E)
+$$
+
+This is called a **confidence interval**.
+
+## A Confidence Interval
+
+Suppose $\hat{p} = 0.41$ and the margin of error is $E = 0.03$.
+
+The interval goes $E$ to the left and $E$ to the right of $\hat{p}$:
+
+![](images/ci-idea.svg)
+
+## A Confidence Interval
+
+$$
+\begin{aligned}
+\hat{p} - E &= 0.41 - 0.03 = 0.38 \\
+\hat{p} + E &= 0.41 + 0.03 = 0.44
+\end{aligned}
+$$
+
+![](images/ci-idea-answer.svg)
+
+The confidence interval is $(0.38, 0.44)$. We think $p$ is between $38\%$ and $44\%$.
+
+## Confidence Level
+
+Every confidence interval comes with a **confidence level**, like $90\%$, $95\%$ or $99\%$.
+
+A $95\%$ confidence level means:
+
+- If we took sample after sample, and made an interval from each one
+- about $95\%$ of those intervals would **contain** $p$
+
+$95\%$ is by far the most common confidence level.
+
+## Coke vs Pepsi
+
+Back to Coke vs Pepsi, where $p = 0.65$.
+
+Take $20$ samples of $n = 100$ students, and make a $95\%$ confidence interval from each one:
+
+![](images/ci-many.svg){.nostretch width=620}
+
+## Coke vs Pepsi
+
+$19$ of the $20$ intervals cross the line $p = 0.65$. They **contain** $p$.
+
+One interval (in red) **misses** $p$. Its sample happened to have a lot of Coke drinkers.
+
+$$
+\frac{19}{20} = 95\%
+$$
+
+In real life we only get **one** interval, and we do not know if it is one of the good ones. We are $95\%$ **confident** that it is.
+
+## Margin of Error
+
+The margin of error is
+
+$$
+E = z^* \sqrt{\frac{\hat{p}(1-\hat{p})}{n}}
+$$
+
+- $z^*$ comes from the **confidence level**
+- $\sqrt{\dfrac{\hat{p}(1-\hat{p})}{n}}$ is the **standard deviation** of the $\hat{p}$-distribution
+
+It looks like last time, but with $\hat{p}$ in place of $p$, since we do not know $p$.
+
+## Critical Value $z^*$
+
+Each confidence level has a number called the **critical value** $z^*$:
+
+| Confidence Level | $80\%$ | $90\%$ | $95\%$ | $99\%$ | $99.9\%$ |
+|:----------------:|:------:|:------:|:------:|:------:|:--------:|
+| $z^*$            | $1.282$ | $1.645$ | $1.960$ | $2.576$ | $3.291$ |
+
+Higher confidence means a **bigger** $z^*$.
+
+## Steps for a Confidence Interval
+
+1. Find $n$ and $\hat{p} = \dfrac{\text{count}}{n}$
+2. Find $z^*$ for the confidence level
+3. Find the margin of error $E = z^* \sqrt{\dfrac{\hat{p}(1-\hat{p})}{n}}$
+4. The interval is $(\hat{p} - E, \; \hat{p} + E)$
+
+## Example 1: A 95% Confidence Interval
+
+In a sample of $n = 250$ shoppers, $210$ say they shop online at least once a month.
+
+Find a $95\%$ confidence interval for the proportion of **all** shoppers who shop online at least once a month.
+
+## Example 1: A 95% Confidence Interval
+
+The sample proportion is
+
+$$
+\hat{p} = \frac{210}{250} = 0.84
+$$
+
+## Example 1: A 95% Confidence Interval
+
+We want the two ends of the interval around $\hat{p} = 0.84$:
+
+![](images/ci-ex1.svg)
+
+## Example 1: A 95% Confidence Interval
+
+For $95\%$ confidence, $z^* = 1.96$. The margin of error is
+
+$$
+\begin{aligned}
+E &= z^* \sqrt{\frac{\hat{p}(1-\hat{p})}{n}} = 1.96 \sqrt{\frac{(0.84)(0.16)}{250}} \\
+&= 1.96 \sqrt{0.0005376} = 1.96 \, (0.0231862) = 0.045
+\end{aligned}
+$$
+
+## Example 1: A 95% Confidence Interval
+
+$$
+\begin{aligned}
+\hat{p} - E &= 0.84 - 0.045 = 0.795 \\
+\hat{p} + E &= 0.84 + 0.045 = 0.885
+\end{aligned}
+$$
+
+![](images/ci-ex1-answer.svg)
+
+## Example 1: A 95% Confidence Interval
+
+The $95\%$ confidence interval is
+
+$$
+(0.795, \; 0.885) \approx (80\%, \; 89\%)
+$$
+
+We are $95\%$ confident $p$ is between $80\%$ and $89\%$. That is the proportion of all shoppers who shop online at least once a month.
+
+## Changing the Confidence Level
+
+What happens if we want to be **more** confident?
+
+- A bigger confidence level has a bigger $z^*$
+- A bigger $z^*$ makes a bigger margin of error $E$
+- A bigger $E$ makes a **wider** interval
+
+It is like fishing with a net. A bigger net is more likely to catch the fish, but tells you less about exactly where it is.
+
+## Example 2: A 90% Confidence Interval
+
+In a sample of $n = 125$ customers, $50$ bought something on sale.
+
+Find a $90\%$ confidence interval for the proportion of **all** customers who buy something on sale.
+
+## Example 2: A 90% Confidence Interval
+
+The sample proportion is
+
+$$
+\hat{p} = \frac{50}{125} = 0.40
+$$
+
+## Example 2: A 90% Confidence Interval
+
+We want the two ends of the interval around $\hat{p} = 0.40$:
+
+![](images/ci-ex2.svg)
+
+## Example 2: A 90% Confidence Interval
+
+For $90\%$ confidence, $z^* = 1.645$. The margin of error is
+
+$$
+\begin{aligned}
+E &= z^* \sqrt{\frac{\hat{p}(1-\hat{p})}{n}} = 1.645 \sqrt{\frac{(0.40)(0.60)}{125}} \\
+&= 1.645 \sqrt{0.00192} = 1.645 \, (0.0438178) = 0.072
+\end{aligned}
+$$
+
+## Example 2: A 90% Confidence Interval
+
+$$
+\begin{aligned}
+\hat{p} - E &= 0.40 - 0.072 = 0.328 \\
+\hat{p} + E &= 0.40 + 0.072 = 0.472
+\end{aligned}
+$$
+
+![](images/ci-ex2-answer.svg)
+
+## Example 2: A 90% Confidence Interval
+
+The $90\%$ confidence interval is
+
+$$
+(0.328, \; 0.472) \approx (33\%, \; 47\%)
+$$
+
+We are $90\%$ confident $p$ is between $33\%$ and $47\%$. That is the proportion of all customers who buy something on sale.
+
+## Example 3: A 99% Confidence Interval
+
+Same sample: $50$ out of $n = 125$ customers bought something on sale.
+
+Now find a $99\%$ confidence interval.
+
+$\hat{p} = 0.40$ as before.
+
+## Example 3: A 99% Confidence Interval
+
+For $99\%$ confidence, $z^* = 2.576$. The margin of error is
+
+$$
+\begin{aligned}
+E &= z^* \sqrt{\frac{\hat{p}(1-\hat{p})}{n}} = 2.576 \sqrt{\frac{(0.40)(0.60)}{125}} \\
+&= 2.576 \sqrt{0.00192} = 2.576 \, (0.0438178) = 0.113
+\end{aligned}
+$$
+
+## Example 3: A 99% Confidence Interval
+
+$$
+\begin{aligned}
+\hat{p} - E &= 0.40 - 0.113 = 0.287 \\
+\hat{p} + E &= 0.40 + 0.113 = 0.513
+\end{aligned}
+$$
+
+![](images/ci-ex3-answer.svg)
+
+## Example 3: A 99% Confidence Interval
+
+The $99\%$ confidence interval is
+
+$$
+(0.287, \; 0.513) \approx (29\%, \; 51\%)
+$$
+
+We are $99\%$ confident $p$ is between $29\%$ and $51\%$. That is the proportion of all customers who buy something on sale.
+
+## 90% vs 99%
+
+The same sample, at two confidence levels:
+
+![](images/ci-compare-90-99.svg)
+
+The $99\%$ interval is **wider**. More confidence costs us a less precise estimate.
+
+## Example 4: Shopping App
+
+A department store thinks $40\%$ of its customers would use a shopping app in the store.
+
+In a poll of $n = 300$ customers, $78$ said they would use the app.
+
+Find a $90\%$ confidence interval. Is the store right about $40\%$?
+
+## Example 4: Shopping App
+
+The sample proportion is
+
+$$
+\hat{p} = \frac{78}{300} = 0.26
+$$
+
+## Example 4: Shopping App
+
+We want the two ends of the interval around $\hat{p} = 0.26$:
+
+![](images/ci-ex4.svg)
+
+## Example 4: Shopping App
+
+For $90\%$ confidence, $z^* = 1.645$. The margin of error is
+
+$$
+\begin{aligned}
+E &= z^* \sqrt{\frac{\hat{p}(1-\hat{p})}{n}} = 1.645 \sqrt{\frac{(0.26)(0.74)}{300}} \\
+&= 1.645 \sqrt{0.0006413} = 1.645 \, (0.0253246) = 0.042
+\end{aligned}
+$$
+
+## Example 4: Shopping App
+
+$$
+\begin{aligned}
+\hat{p} - E &= 0.26 - 0.042 = 0.218 \\
+\hat{p} + E &= 0.26 + 0.042 = 0.302
+\end{aligned}
+$$
+
+![](images/ci-ex4-answer.svg)
+
+## Example 4: Shopping App
+
+The $90\%$ confidence interval is
+
+$$
+(0.218, \; 0.302) \approx (22\%, \; 30\%)
+$$
+
+We are $90\%$ confident $p$ is between $22\%$ and $30\%$. That is the proportion of all customers who would use the app.
+
+$40\%$ is **not** in the interval. It is well above it.
+
+The store is probably **overestimating**.

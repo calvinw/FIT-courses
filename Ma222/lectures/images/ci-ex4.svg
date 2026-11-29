@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 305" width="900" height="305" font-family="sans-serif">
+<rect width="900" height="305" fill="white"/>
+<line x1="40" y1="185" x2="860" y2="185" stroke="#333" stroke-width="2"/>
+<line x1="60.0" y1="179" x2="60.0" y2="191" stroke="#333" stroke-width="2"/>
+<text x="60.0" y="215" font-size="20" text-anchor="middle" fill="#1f5fa8">0.15</text>
+<line x1="216.0" y1="179" x2="216.0" y2="191" stroke="#333" stroke-width="2"/>
+<text x="216.0" y="215" font-size="20" text-anchor="middle" fill="#1f5fa8">0.20</text>
+<line x1="372.0" y1="179" x2="372.0" y2="191" stroke="#333" stroke-width="2"/>
+<text x="372.0" y="215" font-size="20" text-anchor="middle" fill="#1f5fa8">0.25</text>
+<line x1="528.0" y1="179" x2="528.0" y2="191" stroke="#333" stroke-width="2"/>
+<text x="528.0" y="215" font-size="20" text-anchor="middle" fill="#1f5fa8">0.30</text>
+<line x1="684.0" y1="179" x2="684.0" y2="191" stroke="#333" stroke-width="2"/>
+<text x="684.0" y="215" font-size="20" text-anchor="middle" fill="#1f5fa8">0.35</text>
+<line x1="840.0" y1="179" x2="840.0" y2="191" stroke="#333" stroke-width="2"/>
+<text x="840.0" y="215" font-size="20" text-anchor="middle" fill="#1f5fa8">0.40</text>
+<line x1="272.2" y1="125" x2="272.2" y2="185" stroke="#b5121b" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="534.2" y1="125" x2="534.2" y2="185" stroke="#b5121b" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="403.2" y1="125" x2="403.2" y2="185" stroke="#1f5fa8" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="272.2" y="107" width="262.1" height="36" fill="#9ab8de" stroke="#333" stroke-width="2"/>
+<circle cx="403.2" cy="125" r="7" fill="#1f5fa8"/>
+<circle cx="403.2" cy="185" r="5" fill="#1f5fa8"/>
+<rect x="344.2" y="63" width="118" height="30" rx="5" fill="white" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="403.2" y="86" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f5fa8">p&#770; = 0.26</text>
+<rect x="258.7" y="227" width="27" height="30" rx="5" fill="white" stroke="#b5121b" stroke-width="1.5"/>
+<text x="272.2" y="250" font-size="22" font-weight="bold" text-anchor="middle" fill="#b5121b">?</text>
+<rect x="520.7" y="227" width="27" height="30" rx="5" fill="white" stroke="#b5121b" stroke-width="1.5"/>
+<text x="534.2" y="250" font-size="22" font-weight="bold" text-anchor="middle" fill="#b5121b">?</text>
+<text x="272.2" y="285" font-size="22" font-weight="bold" text-anchor="middle" fill="#b5121b">p&#770; &#8722; E</text>
+<text x="534.2" y="285" font-size="22" font-weight="bold" text-anchor="middle" fill="#b5121b">p&#770; + E</text>
+</svg>
