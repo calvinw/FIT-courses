@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="sans-serif">
+<rect width="900" height="380" fill="white"/>
+<line x1="54" y1="320.0" x2="60" y2="320.0" stroke="#333" stroke-width="2"/>
+<text x="50" y="326.0" font-size="18" text-anchor="end" fill="#333">0</text>
+<line x1="54" y1="271.7" x2="60" y2="271.7" stroke="#333" stroke-width="2"/>
+<text x="50" y="277.7" font-size="18" text-anchor="end" fill="#333">20</text>
+<line x1="54" y1="223.3" x2="60" y2="223.3" stroke="#333" stroke-width="2"/>
+<text x="50" y="229.3" font-size="18" text-anchor="end" fill="#333">40</text>
+<line x1="54" y1="175.0" x2="60" y2="175.0" stroke="#333" stroke-width="2"/>
+<text x="50" y="181.0" font-size="18" text-anchor="end" fill="#333">60</text>
+<line x1="54" y1="126.7" x2="60" y2="126.7" stroke="#333" stroke-width="2"/>
+<text x="50" y="132.7" font-size="18" text-anchor="end" fill="#333">80</text>
+<line x1="54" y1="78.3" x2="60" y2="78.3" stroke="#333" stroke-width="2"/>
+<text x="50" y="84.3" font-size="18" text-anchor="end" fill="#333">100</text>
+<line x1="54" y1="30.0" x2="60" y2="30.0" stroke="#333" stroke-width="2"/>
+<text x="50" y="36.0" font-size="18" text-anchor="end" fill="#333">120</text>
+<rect x="63.0" y="182.2" width="28.2" height="137.8" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="77.1" y="342" font-size="14" text-anchor="middle" fill="#333">Jan</text>
+<rect x="97.2" y="194.3" width="28.2" height="125.7" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="111.2" y="342" font-size="14" text-anchor="middle" fill="#333">Feb</text>
+<rect x="131.3" y="104.9" width="28.2" height="215.1" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="145.4" y="342" font-size="14" text-anchor="middle" fill="#333">Mar</text>
+<rect x="165.5" y="158.1" width="28.2" height="161.9" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="179.6" y="342" font-size="14" text-anchor="middle" fill="#333">Apr</text>
+<rect x="199.7" y="136.3" width="28.2" height="183.7" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="213.8" y="342" font-size="14" text-anchor="middle" fill="#333">May</text>
+<rect x="233.8" y="220.9" width="28.2" height="99.1" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="247.9" y="342" font-size="14" text-anchor="middle" fill="#333">Jun</text>
+<rect x="268.0" y="165.3" width="28.2" height="154.7" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="282.1" y="342" font-size="14" text-anchor="middle" fill="#333">Jul</text>
+<rect x="302.2" y="150.8" width="28.2" height="169.2" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="316.2" y="342" font-size="14" text-anchor="middle" fill="#333">Aug</text>
+<rect x="336.3" y="121.8" width="28.2" height="198.2" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="350.4" y="342" font-size="14" text-anchor="middle" fill="#333">Sep</text>
+<rect x="370.5" y="155.7" width="28.2" height="164.3" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="384.6" y="342" font-size="14" text-anchor="middle" fill="#333">Oct</text>
+<rect x="404.7" y="73.5" width="28.2" height="246.5" fill="#e8a0a4" stroke="#b5121b" stroke-width="2.5"/>
+<text x="418.7" y="342" font-size="14" text-anchor="middle" fill="#333">Nov</text>
+<text x="418.7" y="65.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#b5121b">102</text>
+<rect x="438.8" y="189.5" width="28.2" height="130.5" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="452.9" y="342" font-size="14" text-anchor="middle" fill="#333">Dec</text>
+<rect x="473.0" y="51.8" width="28.2" height="268.2" fill="#e8a0a4" stroke="#b5121b" stroke-width="2.5"/>
+<text x="487.1" y="342" font-size="14" text-anchor="middle" fill="#333">Jan</text>
+<text x="487.1" y="43.8" font-size="16" font-weight="bold" text-anchor="middle" fill="#b5121b">111</text>
+<rect x="507.2" y="85.6" width="28.2" height="234.4" fill="#e8a0a4" stroke="#b5121b" stroke-width="2.5"/>
+<text x="521.2" y="342" font-size="14" text-anchor="middle" fill="#333">Feb</text>
+<text x="521.2" y="77.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#b5121b">97</text>
+<rect x="541.3" y="146.0" width="28.2" height="174.0" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="555.4" y="342" font-size="14" text-anchor="middle" fill="#333">Mar</text>
+<rect x="575.5" y="150.8" width="28.2" height="169.2" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="589.6" y="342" font-size="14" text-anchor="middle" fill="#333">Apr</text>
+<rect x="609.7" y="143.6" width="28.2" height="176.4" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="623.8" y="342" font-size="14" text-anchor="middle" fill="#333">May</text>
+<rect x="643.8" y="129.1" width="28.2" height="190.9" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="657.9" y="342" font-size="14" text-anchor="middle" fill="#333">Jun</text>
+<rect x="678.0" y="107.3" width="28.2" height="212.7" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="692.1" y="342" font-size="14" text-anchor="middle" fill="#333">Jul</text>
+<rect x="712.2" y="165.3" width="28.2" height="154.7" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="726.2" y="342" font-size="14" text-anchor="middle" fill="#333">Aug</text>
+<rect x="746.3" y="83.2" width="28.2" height="236.8" fill="#e8a0a4" stroke="#b5121b" stroke-width="2.5"/>
+<text x="760.4" y="342" font-size="14" text-anchor="middle" fill="#333">Sep</text>
+<text x="760.4" y="75.2" font-size="16" font-weight="bold" text-anchor="middle" fill="#b5121b">98</text>
+<rect x="780.5" y="102.5" width="28.2" height="217.5" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="794.6" y="342" font-size="14" text-anchor="middle" fill="#333">Oct</text>
+<rect x="814.7" y="124.2" width="28.2" height="195.8" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="828.8" y="342" font-size="14" text-anchor="middle" fill="#333">Nov</text>
+<rect x="848.8" y="138.8" width="28.2" height="181.2" fill="#9ab8de" stroke="#333" stroke-width="1.5"/>
+<text x="862.9" y="342" font-size="14" text-anchor="middle" fill="#333">Dec</text>
+<line x1="60" y1="320" x2="880" y2="320" stroke="#333" stroke-width="2"/>
+<line x1="60" y1="30" x2="60" y2="320" stroke="#333" stroke-width="2"/>
+<text x="265.0" y="370" font-size="18" text-anchor="middle" fill="#333">Year 1</text>
+<text x="675.0" y="370" font-size="18" text-anchor="middle" fill="#333">Year 2</text>
+<line x1="60" y1="90.4" x2="880" y2="90.4" stroke="#1f5fa8" stroke-width="3" stroke-dasharray="10 6"/>
+<rect x="68" y="52.4" width="110" height="30" rx="5" fill="white" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="123" y="74.4" font-size="20" font-weight="bold" text-anchor="middle" fill="#1f5fa8">Q = 95</text>
+</svg>

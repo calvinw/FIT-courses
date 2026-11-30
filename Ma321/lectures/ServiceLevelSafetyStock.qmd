@@ -1,0 +1,315 @@
+---
+title: "Service Level, Lost Sales, Safety Stock"
+author: "Calvin Williamson, Science and Math"
+format:
+  revealjs:
+    theme: default
+    html-math-method: katex
+---
+
+## Where We Are Going
+
+A store sells one product. At the **start of each month** it restocks to $Q$ units.
+
+Demand changes from month to month.
+
+- How often will the store run out?
+- What **service level** does $Q$ give?
+- What $Q$ should the store stock to?
+
+## Stocking Each Month
+
+1. At the start of the month, restock to $Q$ units
+2. Customers buy during the month. This is the **demand**
+3. If demand is $Q$ or less, every customer is served
+4. If demand is more than $Q$, the store runs out. These are **lost sales**
+
+$Q$ is the standard name for the **stocking level**.
+
+## 24 Months of Demand
+
+Monthly demand for the product over the next 24 months:
+
+::: {style="font-size: 0.7em"}
+|        | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+|:-------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Y1 | 57  | 52  | 89  | 67  | 76  | 41  | 64  | 70  | 82  | 68  | 102 | 54  |
+| Y2 | 111 | 97  | 72  | 70  | 73  | 79  | 88  | 64  | 98  | 90  | 81  | 75  |
+:::
+
+## 24 Months of Demand
+
+![](images/sl-demand-bars.svg){.nostretch width=900}
+
+## Stock to Q = 95
+
+Suppose the store stocks to $Q = 95$ at the start of every month:
+
+![](images/sl-demand-bars-95.svg){.nostretch width=900}
+
+The red months have demand **above** $95$.
+
+## Lost Sales
+
+The months with demand above $95$:
+
+$$
+\text{Nov } 102 \qquad \text{Jan } 111 \qquad \text{Feb } 97 \qquad \text{Sep } 98
+$$
+
+That is $4$ of the $24$ months:
+
+$$
+\frac{4}{24} = 0.167 \approx 17\%
+$$
+
+The store had lost sales in about $17\%$ of the months.
+
+## Attained Service Level
+
+The **service level** is the percentage of months with **no** lost sales.
+
+$20$ of the $24$ months had no lost sales:
+
+$$
+\text{attained service level} = \frac{20}{24} = 0.833 \approx 83\%
+$$
+
+**Attained** means what actually happened in these $24$ months.
+
+## Demand Distribution
+
+A histogram of the $24$ months of demand looks like a **normal curve**:
+
+![](images/sl-demand-hist.svg){.nostretch width=760}
+
+From past years, demand is normal with mean $76$ and standard deviation $\sigma = 16$.
+
+## Predicted Service Level
+
+The service level is the chance that demand is $Q$ **or less**.
+
+That is the **left tail area** for $Q = 95$:
+
+![](images/sl-curve-95.svg)
+
+## Predicted Service Level
+
+Find the z-value for $Q = 95$:
+
+$$
+z = \frac{Q - \text{mean}}{\sigma} = \frac{95 - 76}{16} = 1.19
+$$
+
+The left tail area is
+
+$$
+\text{NORMSDIST}(1.19) = 0.8830
+$$
+
+## Predicted Service Level
+
+![](images/sl-curve-95-left.svg)
+
+$$
+\text{predicted service level} = 0.8830 \approx 88\%
+$$
+
+## Chance of Lost Sales
+
+Lost sales happen when demand is **more** than $Q$:
+
+$$
+1 - \text{NORMSDIST}(1.19) = 0.1170 \approx 12\%
+$$
+
+![](images/sl-curve-95-right.svg)
+
+## Attained vs Predicted
+
+Stocking to $Q = 95$ every month:
+
+|                | Service Level | Lost Sales |
+|:---------------|:-------------:|:----------:|
+| Attained       | $83\%$        | $17\%$     |
+| Predicted      | $88\%$        | $12\%$     |
+
+**Attained** comes from the $24$ months that happened.
+
+**Predicted** comes from the normal curve. It is what we expect over many months.
+
+They are close. With only $24$ months, a few high months move the attained level.
+
+## Safety Stock
+
+$Q = 95$ is above the mean demand of $76$.
+
+The extra is called the **safety stock**:
+
+$$
+\text{safety stock} = Q - \text{mean} = 95 - 76 = 19
+$$
+
+![](images/sl-curve-95-safety.svg)
+
+## Service Factor
+
+The z-value for $Q$ is called the **service factor**.
+
+It says how many standard deviations of safety stock we keep:
+
+$$
+\text{safety stock} = z \times \sigma
+$$
+
+$$
+Q = \text{mean} + \text{safety stock}
+$$
+
+## The Formulas
+
+$$
+\begin{aligned}
+\text{service level} &= \text{NORMSDIST}(z) \\
+\text{chance of lost sales} &= 1 - \text{NORMSDIST}(z) \\
+z &= \text{NORMSINV}(\text{service level}) \\
+\text{safety stock} &= z \times \sigma \\
+Q &= \text{mean} + \text{safety stock}
+\end{aligned}
+$$
+
+## Choosing Q
+
+Now we go the **other way**.
+
+The store decides on a service level first, then finds $Q$:
+
+1. Find the service factor $z = \text{NORMSINV}(\text{service level})$
+2. Find the safety stock $z \times \sigma$, rounded **up**
+3. Stock to $Q = \text{mean} + \text{safety stock}$ at the start of each month
+
+## Service Factor for 98%
+
+A $98\%$ service level is a left tail area of $0.98$:
+
+$$
+z = \text{NORMSINV}(0.98) = 2.05
+$$
+
+![](images/sl-z-98.svg)
+
+## Service Factor for 90%
+
+A $90\%$ service level is a left tail area of $0.90$:
+
+$$
+z = \text{NORMSINV}(0.90) = 1.28
+$$
+
+![](images/sl-z-90.svg)
+
+## Example 1: A 98% Service Level
+
+Demand is normal with mean $76$ and standard deviation $16$.
+
+The store must have a $98\%$ service level. What $Q$ should it stock to?
+
+![](images/sl-curve-98-q.svg)
+
+## Example 1: A 98% Service Level
+
+The service factor is
+
+$$
+z = \text{NORMSINV}(0.98) = 2.05
+$$
+
+The safety stock is
+
+$$
+\text{safety stock} = 2.05 \times 16 = 32.8 \approx 33
+$$
+
+## Example 1: A 98% Service Level
+
+$$
+Q = 76 + 33 = 109
+$$
+
+![](images/sl-curve-98-answer.svg)
+
+Stock to $109$ at the start of each month for a $98\%$ service level.
+
+## Example 1: A 98% Service Level
+
+Check with the $24$ months. Only Jan of Year 2, with $111$, is above $109$:
+
+$$
+\text{attained service level} = \frac{23}{24} = 0.958 \approx 96\%
+$$
+
+Close to the $98\%$ we planned for.
+
+## Example 2: Safety Stock
+
+In the past, mean demand for an item was $105$ with a standard deviation of $12$.
+
+The store wants a $90\%$ service level.
+
+What is the stocking level, and how much safety stock is this?
+
+![](images/sl-curve-105-90-q.svg)
+
+## Example 2: Safety Stock
+
+The service factor is
+
+$$
+z = \text{NORMSINV}(0.90) = 1.28
+$$
+
+The safety stock is
+
+$$
+\text{safety stock} = 1.28 \times 12 = 15.36 \approx 16
+$$
+
+We round **up**, so the service level is at least $90\%$.
+
+## Example 2: Safety Stock
+
+$$
+Q = 105 + 16 = 121
+$$
+
+![](images/sl-curve-105-90-answer.svg)
+
+Keep $16$ units of safety stock and stock to $121$.
+
+## Example 3: Service Level from Safety Stock
+
+Same item: mean $105$, standard deviation $12$.
+
+What if the safety stock is $20$ units? What service level does this give?
+
+![](images/sl-curve-105-ss20.svg)
+
+## Example 3: Service Level from Safety Stock
+
+The service factor is
+
+$$
+z = \frac{\text{safety stock}}{\sigma} = \frac{20}{12} = 1.67
+$$
+
+The service level is
+
+$$
+\text{NORMSDIST}(1.67) = 0.9525
+$$
+
+## Example 3: Service Level from Safety Stock
+
+![](images/sl-curve-105-ss20-answer.svg)
+
+$20$ units of safety stock gives about a $95\%$ service level.
