@@ -3,6 +3,11 @@ title: "CS211 Review 3"
 format:
   html:
     embed-resources: true
+    include-in-header:
+      text: |
+        <style>
+        ol[type="A"] > li > ul { margin-bottom: 1em; }
+        </style>
 ---
 
 Choose the best answer for each question.
