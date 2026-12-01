@@ -1,0 +1,218 @@
+---
+title: "CS211 Review 3"
+format:
+  html:
+    embed-resources: true
+---
+
+Choose the best answer for each question.
+
+**1.** You open a codespace for your repository. Where in Visual Studio Code do you see your repository's files and folders?
+
+A) In the terminal at the bottom of the screen
+B) On the repository's GitHub page only
+C) In the Explorer (the file list) on the left side of the screen
+D) In the OpenCode prompt
+
+**2.** An agent says it saved a chart as `charts/revenue.png`. How can you check that the file is really there in the codespace?
+
+A) Open the `charts` folder in the Explorer on the left and click `revenue.png` to look at it
+B) Refresh the public GitHub page before committing
+C) Close the codespace and open it again
+D) You can't see files that an agent makes
+
+**3.** How do you open a new terminal in a codespace?
+
+A) Click the green **Code** button on GitHub
+B) Type `/terminal` into the Explorer
+C) Right-click on `README.md`
+D) Open the menu (☰) and choose **Terminal → New Terminal**
+
+**4.** Can you have more than one terminal open in the same codespace?
+
+A) Yes, you can open several terminals and switch between them
+B) No, a codespace has exactly one terminal
+C) Only if you create a second codespace
+D) Only on the `main` branch
+
+**5.** You have a terminal open in your codespace. What do you type, and then press **Enter**, to start the OpenCode agent?
+
+A) `git push`
+B) `opencode`
+C) `/models`
+D) `npm run models`
+
+**6.** OpenCode has a **Build** mode and a **Plan** mode. What is the difference?
+
+A) Build mode makes a website; Plan mode makes a database
+B) Build mode uses a free model; Plan mode uses a paid model
+C) In Build mode the agent can edit files and run commands; in Plan mode it only reads your files and suggests a plan, without changing anything
+D) Plan mode commits and pushes your files; Build mode does not
+
+**7.** What is an AI agent, like OpenCode, Claude Code, or Codex?
+
+A) An AI helper that can create and edit files and run commands in your project for you
+B) A person who reviews your pull requests
+C) A table in a Dolt database
+D) A website that hosts repositories
+
+**8.** What is an agent harness?
+
+A) A cable that connects the codespace to the internet
+B) The LLM itself
+C) A GitHub setting that makes a repository private
+D) The program that connects an LLM to your files, a terminal, and Git, so it can do more than just talk
+
+**9.** Which of these is **not** an agent harness?
+
+A) OpenCode
+B) Claude Code
+C) DoltHub
+D) Codex
+
+**10.** Inside OpenCode, what does the command `/models` do?
+
+A) Deletes the current model
+B) Shows a list of models so you can choose which one the agent uses
+C) Commits your files
+D) Starts the dev server
+
+**11.** Inside OpenCode, what does the command `/connect` do?
+
+A) Lets you choose a provider, such as OpenRouter, and enter your API key for it
+B) Connects the codespace to the lab printer
+C) Merges your branch into `main`
+D) Opens a new terminal
+
+**12.** How can you check which model OpenCode is using right now?
+
+A) Look in the `README.md` file
+B) Ask GitHub support
+C) Open the repository's **Settings** page
+D) Look at the bottom of the OpenCode screen, which shows the model and its provider
+
+**13.** What is OpenRouter?
+
+A) A model made by DeepSeek
+B) A provider: a service that gives you access to many different models with one API key
+C) A type of database
+D) An agent harness like Codex
+
+**14.** The bottom of OpenCode shows **DeepSeek V4.1 Flash** with **OpenRouter** as the provider. Which statement is correct?
+
+A) OpenRouter is the model and DeepSeek V4.1 Flash is the provider
+B) Both are providers
+C) DeepSeek V4.1 Flash is the model, and OpenRouter is the provider that gives OpenCode access to it
+D) Both are agent harnesses
+
+**15.** Where should you put your OpenRouter API key?
+
+A) Paste it only into OpenCode's prompt when it asks, and never put it in a file in your repository
+B) In `README.md`, so you don't forget it
+C) In a commit message
+D) On the repository's main page, so classmates can use it
+
+**16.** Your repository is public and you accidentally commit a file containing your API key. What is the risk?
+
+A) The codespace will stop working
+B) Anyone could find the key and use it, and the cost would be charged to you
+C) The key stops working on the `main` branch only
+D) There is no risk, API keys are not secret
+
+**17.** You are building a website in a codespace. What does the dev server do?
+
+A) Publishes the site to the whole internet right away
+B) Deletes old versions of your files
+C) Stores your database tables
+D) Runs your copy of the site inside the codespace, and reloads the page when a file changes
+
+**18.** How do you start the dev server for a web app in a codespace?
+
+A) Ask the agent to start it, or run the start command (such as `start_servers.sh`) in a terminal
+B) Click **Settings → Pages** on GitHub
+C) Type `/models` in OpenCode
+D) Open `index.html` in the Explorer
+
+**19.** You ask the agent to change a button's color, and the change shows up in the dev server. Has the public website changed?
+
+A) Yes, the dev server updates the public site
+B) Yes, but only for collaborators
+C) No, not until the change is committed and pushed (and the site is deployed)
+D) No, and the change can never be published
+
+**20.** Put these steps for building a web app with an agent in a codespace in the right order: (1) commit and push, (2) start the dev server and open the app, (3) create a codespace and start the agent, (4) describe the change you want in a prompt and check it in the app.
+
+A) 1, 2, 3, 4
+B) 3, 2, 4, 1
+C) 4, 3, 1, 2
+D) 2, 1, 4, 3
+
+**21.** How can a codespace work with a Dolt database?
+
+A) It can't; Dolt only works on DoltHub's website
+B) A codespace can only hold web pages, not databases
+C) Only by copying every table into the system prompt
+D) Dolt can run inside the codespace, so you can clone a database from DoltHub, and an agent can query and change it there
+
+**22.** An agent changes some rows of a Dolt database in your codespace. What must happen for those changes to show up on DoltHub?
+
+A) Nothing, DoltHub updates by itself every time a row changes
+B) You must delete the codespace
+C) The changes must be committed in Dolt and pushed to DoltHub
+D) You must push the repository to GitHub Pages
+
+**23.** An agent can use a Dolt database through a Dolt MCP server. You ask, "How many orders were placed in April?" What should the agent do?
+
+A) Guess a reasonable number
+B) Write a SQL query, run it through the MCP server's tool, and answer using the real result
+C) Ask you to count the orders yourself
+D) Refuse, because LLMs can't read databases
+
+**24.** What does MCP stand for?
+
+A) Model Control Program
+B) Managed Code Process
+C) Model Context Protocol
+D) Multiple Computer Platform
+
+**25.** What is MCP?
+
+A) A new LLM made by Anthropic
+B) A way to train an LLM on your files
+C) A programming language for websites
+D) A standard way for AI apps to connect to tools and data, so an LLM can use them while it answers
+
+**26.** An MCP server is available to an AI app. Who actually runs the tool when the LLM asks for it?
+
+A) The AI app calls the MCP server, then passes the result back to the LLM
+B) The LLM runs the tool itself, inside its own training data
+C) The user has to run it by hand
+D) GitHub runs it
+
+**27.** Put these steps of a tool call in the right order: (1) the AI app calls the tool or MCP server, (2) the LLM writes its final answer using the result, (3) the AI app sends the prompt and the available tools to the LLM, (4) the LLM asks for a tool call, (5) the AI app sends the tool's result to the LLM.
+
+A) 1, 2, 3, 4, 5
+B) 4, 3, 1, 2, 5
+C) 3, 4, 1, 5, 2
+D) 3, 1, 4, 2, 5
+
+**28.** What is a big advantage of MCP over each app building its own tools?
+
+A) It makes the LLM never make mistakes
+B) It is a standard, so one MCP server can work with many different AI apps and models
+C) It removes the need for a prompt
+D) It makes every model free to use
+
+**29.** In an AI app like Claude, what is a connector?
+
+A) A cable between two computers
+B) A prompt that combines two ideas
+C) A branch that connects to `main`
+D) A link between the AI app and an outside service, such as Google Drive or Gmail, usually through an MCP server, so the LLM can use that service
+
+**30.** You add a Google Drive connector to your AI app and ask, "Summarize my notes from last week." Why can the LLM now answer?
+
+A) It can call the connector's tools to search and read your Drive files, then use what they return
+B) It memorized your Drive during training
+C) Google emails the files to the LLM every night
+D) It can't; connectors only work with databases
