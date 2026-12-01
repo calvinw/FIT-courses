@@ -1,0 +1,68 @@
+---
+title: "A Real Web App with Supabase"
+author: "Calvin Williamson, Science and Math"
+subtitle: "Fall 26"
+format:
+  revealjs:
+    mermaid:
+      theme: forest
+---
+
+## The Plan {.smaller}
+
+1. Run a starter todo app in a codespace
+2. Make a Supabase project (a database with user accounts)
+3. Have the agent connect the app to Supabase
+4. Test it with two accounts
+5. Publish it on the web with GitHub Pages
+6. Make it better with new features
+
+Repository: [github.com/calvinw/supabase-codespace](https://github.com/calvinw/supabase-codespace)
+
+## The Starter App
+
+- A todo list made with React, Vite, and Tailwind CSS
+- It has **Sign in** and **Create an account** pages
+- But they are only **pretend**:
+  - Any email and password work
+  - Everyone is shown as `you@example.com`
+  - Todos are saved only in this browser
+
+Open the app in a different browser and the list is empty.
+
+## What is Supabase
+
+- A service that gives your app a **real database** and **user accounts**
+- The database is **Postgres**, a relational database with tables, like Dolt
+- It handles sign up, sign in, and passwords for you
+- Free to start: sign up at [supabase.com](https://supabase.com)
+
+## The Pieces
+
+- **The app**: the pages people see, running in the browser
+- **Supabase Auth**: the list of accounts, with emails and passwords
+- **Supabase Database**: the `todos` table
+- **The agent**: makes the changes in the codespace
+- **GitHub Pages**: puts the app on the web for everyone
+
+## The Dev Server
+
+- Runs your copy of the app inside the codespace
+- Open it from the link the agent gives you, or the **Ports** tab (port **5173**)
+- The page reloads by itself when a file changes
+- Only you can see it until you publish
+- To start it again later: `./setup_dev_server.sh`
+
+## The todos Table {.smaller}
+
+| id | user_id | title | done | created_at |
+|---|---|---|---|---|
+| 1a… | 3f2a… | Buy fabric | false | 2026-12-01 |
+| 7c… | 3f2a… | Sketch dress | true | 2026-12-01 |
+| 9e… | 8b07… | Study for quiz | false | 2026-12-02 |
+
+- Each row represents a different todo
+- All todos from all users are in this table
+- `id` is the **primary key**: it is different on every row
+- `user_id` is a **foreign key**: it points to the account that owns the todo
+- One user can have many todos, so the same `user_id` repeats
