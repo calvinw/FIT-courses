@@ -140,12 +140,19 @@ B) Yes, but only for collaborators
 C) No, not until the change is committed and pushed (and the site is deployed)
 D) No, and the change can never be published
 
-**20.** Put these steps for building a web app with an agent in a codespace in the right order: (1) commit and push, (2) start the dev server and open the app, (3) create a codespace and start the agent, (4) describe the change you want in a prompt and check it in the app.
+**20.** Here are the steps for building a web app with an agent in a codespace, out of order:
 
-A) 1, 2, 3, 4
-B) 3, 2, 4, 1
-C) 4, 3, 1, 2
-D) 2, 1, 4, 3
+a) Commit and push
+b) Start the dev server and open the app
+c) Create a codespace and start the agent
+d) Describe the change you want in a prompt and check it in the app
+
+What is the right order?
+
+A) a, b, c, d
+B) c, b, d, a
+C) d, c, a, b
+D) b, a, d, c
 
 **21.** How can a codespace work with a Dolt database?
 
@@ -189,12 +196,20 @@ B) The LLM runs the tool itself, inside its own training data
 C) The user has to run it by hand
 D) GitHub runs it
 
-**27.** Put these steps of a tool call in the right order: (1) the AI app calls the tool or MCP server, (2) the LLM writes its final answer using the result, (3) the AI app sends the prompt and the available tools to the LLM, (4) the LLM asks for a tool call, (5) the AI app sends the tool's result to the LLM.
+**27.** Here are the steps of a tool call, out of order:
 
-A) 1, 2, 3, 4, 5
-B) 4, 3, 1, 2, 5
-C) 3, 4, 1, 5, 2
-D) 3, 1, 4, 2, 5
+a) The AI app calls the tool or MCP server
+b) The LLM writes its final answer using the result
+c) The AI app sends the prompt and the available tools to the LLM
+d) The LLM asks for a tool call
+e) The AI app sends the tool's result to the LLM
+
+What is the right order?
+
+A) a, b, c, d, e
+B) d, c, a, b, e
+C) c, d, a, e, b
+D) c, a, d, b, e
 
 **28.** What is a big advantage of MCP over each app building its own tools?
 

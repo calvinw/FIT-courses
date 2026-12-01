@@ -2323,12 +2323,19 @@ vertical-align: -.125em;
 <li>No, not until the change is committed and pushed (and the site is deployed)</li>
 <li>No, and the change can never be published</li>
 </ol>
-<p><strong>20.</strong> Put these steps for building a web app with an agent in a codespace in the right order: (1) commit and push, (2) start the dev server and open the app, (3) create a codespace and start the agent, (4) describe the change you want in a prompt and check it in the app.</p>
+<p><strong>20.</strong> Here are the steps for building a web app with an agent in a codespace, out of order:</p>
+<ol type="a">
+<li>Commit and push</li>
+<li>Start the dev server and open the app</li>
+<li>Create a codespace and start the agent</li>
+<li>Describe the change you want in a prompt and check it in the app</li>
+</ol>
+<p>What is the right order?</p>
 <ol type="A">
-<li>1, 2, 3, 4</li>
-<li>3, 2, 4, 1</li>
-<li>4, 3, 1, 2</li>
-<li>2, 1, 4, 3</li>
+<li>a, b, c, d</li>
+<li>c, b, d, a</li>
+<li>d, c, a, b</li>
+<li>b, a, d, c</li>
 </ol>
 <p><strong>21.</strong> How can a codespace work with a Dolt database?</p>
 <ol type="A">
@@ -2372,12 +2379,20 @@ vertical-align: -.125em;
 <li>The user has to run it by hand</li>
 <li>GitHub runs it</li>
 </ol>
-<p><strong>27.</strong> Put these steps of a tool call in the right order: (1) the AI app calls the tool or MCP server, (2) the LLM writes its final answer using the result, (3) the AI app sends the prompt and the available tools to the LLM, (4) the LLM asks for a tool call, (5) the AI app sends the tool’s result to the LLM.</p>
+<p><strong>27.</strong> Here are the steps of a tool call, out of order:</p>
+<ol type="a">
+<li>The AI app calls the tool or MCP server</li>
+<li>The LLM writes its final answer using the result</li>
+<li>The AI app sends the prompt and the available tools to the LLM</li>
+<li>The LLM asks for a tool call</li>
+<li>The AI app sends the tool’s result to the LLM</li>
+</ol>
+<p>What is the right order?</p>
 <ol type="A">
-<li>1, 2, 3, 4, 5</li>
-<li>4, 3, 1, 2, 5</li>
-<li>3, 4, 1, 5, 2</li>
-<li>3, 1, 4, 2, 5</li>
+<li>a, b, c, d, e</li>
+<li>d, c, a, b, e</li>
+<li>c, d, a, e, b</li>
+<li>c, a, d, b, e</li>
 </ol>
 <p><strong>28.</strong> What is a big advantage of MCP over each app building its own tools?</p>
 <ol type="A">
