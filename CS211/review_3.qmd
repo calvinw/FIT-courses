@@ -262,7 +262,7 @@ D) A link between the AI app and an outside service, such as Google Drive or Gma
 
 **30.** You add a Google Drive connector to your AI app and ask, "Summarize my notes from last week." Why can the LLM now answer?
 
-A) It can call the connector's tools to search and read your Drive files, then use what they return
+A) It can have the AI app call the connector on its behalf to get the info it needs
 B) It memorized your Drive during training
 C) Google emails the files to the LLM every night
 D) It can't; connectors only work with databases
