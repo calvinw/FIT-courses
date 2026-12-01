@@ -144,31 +144,31 @@ D) No, and the change can never be published
 
 A)
 
-   1. Commit and push
-   2. Start the dev server and open the app
-   3. Create a codespace and start the agent
-   4. Describe the change you want in a prompt and check it in the app
+   - Commit and push
+   - Start the dev server and open the app
+   - Create a codespace and start the agent
+   - Describe the change you want in a prompt and check it in the app
 
 B)
 
-   1. Create a codespace and start the agent
-   2. Start the dev server and open the app
-   3. Describe the change you want in a prompt and check it in the app
-   4. Commit and push
+   - Create a codespace and start the agent
+   - Start the dev server and open the app
+   - Describe the change you want in a prompt and check it in the app
+   - Commit and push
 
 C)
 
-   1. Describe the change you want in a prompt and check it in the app
-   2. Create a codespace and start the agent
-   3. Commit and push
-   4. Start the dev server and open the app
+   - Describe the change you want in a prompt and check it in the app
+   - Create a codespace and start the agent
+   - Commit and push
+   - Start the dev server and open the app
 
 D)
 
-   1. Start the dev server and open the app
-   2. Commit and push
-   3. Describe the change you want in a prompt and check it in the app
-   4. Create a codespace and start the agent
+   - Start the dev server and open the app
+   - Commit and push
+   - Describe the change you want in a prompt and check it in the app
+   - Create a codespace and start the agent
 
 **21.** How can a codespace work with a Dolt database?
 
@@ -216,35 +216,35 @@ D) GitHub runs it
 
 A)
 
-   1. The AI app calls the tool or MCP server
-   2. The LLM writes its final answer using the result
-   3. The AI app sends the prompt and the available tools to the LLM
-   4. The LLM asks for a tool call
-   5. The AI app sends the tool's result to the LLM
+   - The AI app calls the tool or MCP server
+   - The LLM writes its final answer using the result
+   - The AI app sends the prompt and the available tools to the LLM
+   - The LLM asks for a tool call
+   - The AI app sends the tool's result to the LLM
 
 B)
 
-   1. The LLM asks for a tool call
-   2. The AI app sends the prompt and the available tools to the LLM
-   3. The AI app calls the tool or MCP server
-   4. The LLM writes its final answer using the result
-   5. The AI app sends the tool's result to the LLM
+   - The LLM asks for a tool call
+   - The AI app sends the prompt and the available tools to the LLM
+   - The AI app calls the tool or MCP server
+   - The LLM writes its final answer using the result
+   - The AI app sends the tool's result to the LLM
 
 C)
 
-   1. The AI app sends the prompt and the available tools to the LLM
-   2. The LLM asks for a tool call
-   3. The AI app calls the tool or MCP server
-   4. The AI app sends the tool's result to the LLM
-   5. The LLM writes its final answer using the result
+   - The AI app sends the prompt and the available tools to the LLM
+   - The LLM asks for a tool call
+   - The AI app calls the tool or MCP server
+   - The AI app sends the tool's result to the LLM
+   - The LLM writes its final answer using the result
 
 D)
 
-   1. The AI app sends the prompt and the available tools to the LLM
-   2. The AI app calls the tool or MCP server
-   3. The LLM asks for a tool call
-   4. The LLM writes its final answer using the result
-   5. The AI app sends the tool's result to the LLM
+   - The AI app sends the prompt and the available tools to the LLM
+   - The AI app calls the tool or MCP server
+   - The LLM asks for a tool call
+   - The LLM writes its final answer using the result
+   - The AI app sends the tool's result to the LLM
 
 **28.** What is a big advantage of MCP over each app building its own tools?
 
