@@ -1,0 +1,93 @@
+---
+format:
+  pdf:
+    geometry:
+      - margin=0.6in
+    fontsize: 10pt
+    include-in-header:
+      text: |
+        \usepackage{enumitem}
+        \usepackage{tikz}
+        \setlist{nosep,leftmargin=*}
+        \setlength{\parskip}{4pt}
+        \setlength{\parindent}{0pt}
+        \pagenumbering{gobble}
+  html:
+    embed-resources: true
+---
+
+# MA222 Review 3
+
+Name: ______________________________
+
+Calculator and standard normal table allowed. No notes, no phone, no internet. Show your work.
+
+**1.** Running shoes last a number of miles that is normal with $\mu = 500$ miles and $\sigma = 80$ miles. What proportion of shoes last more than $600$ miles? Sketch the area.
+
+```{=latex}
+\vspace{1.15in}
+```
+
+**2.** A pollster surveys a sample of FIT students and makes a $95\%$ confidence interval for the proportion $p$ of all FIT students who shop secondhand. What does $95\%$ confident mean?
+
+A) $95\%$ of all FIT students shop secondhand \
+B) The pollster surveyed exactly $95$ students \
+C) If we took sample after sample and made an interval from each one, about $95\%$ of those intervals would contain $p$ \
+D) $95\%$ of the students in the sample shop secondhand
+
+```{=latex}
+\vspace{0.2in}
+```
+
+**3.** Commute times are normal with $\mu = 40$ minutes and $\sigma = 6$ minutes. What is the chance a commute takes less than $31$ minutes? Sketch the area.
+
+```{=latex}
+\vspace{1.15in}
+```
+
+**4.** In a sample of $n = 250$ shoppers, $150$ say they compare prices online before buying. Find a $95\%$ confidence interval for the proportion of all shoppers who compare prices online. Use $z^* = 1.96$.
+
+```{=latex}
+\vspace{1.45in}
+```
+
+**5.** Use the standard normal table. Sketch the area, then find the left tail area for $z = 0.42$.
+
+```{=latex}
+\vspace{0.9in}
+```
+
+**6.** $p = 0.40$ and $n = 96$. What is the mean and the std deviation of the $\hat{p}$ distribution?
+
+```{=latex}
+\vspace{0.9in}
+```
+
+**7.** Daily coffee sales at a cafe are normal with $\mu = 180$ cups and $\sigma = 20$ cups. The right tail area for $x = 200$ is $0.1587$. Which statement is correct?
+
+A) About $16\%$ of days sell less than $200$ cups \
+B) About $16\%$ of days sell more than $200$ cups \
+C) The cafe sells exactly $200$ cups on about $16\%$ of days \
+D) About $84\%$ of days sell more than $200$ cups
+
+```{=latex}
+\vspace{0.55in}
+```
+
+**8.** $70\%$ of all FIT students own a tablet. In a sample of $n = 40$ students, what is the chance that $60\%$ or less own a tablet? Sketch the area.
+
+```{=latex}
+\vspace{1.25in}
+```
+
+**9.** Use the standard normal table. Find the z-value that gives a left tail area of $35\%$.
+
+```{=latex}
+\vspace{0.9in}
+```
+
+**10.** Monthly sales for salespeople are normal with $\mu = \$50{,}000$ and $\sigma = \$8{,}000$. The top $20\%$ of salespeople get a bonus. How much must a salesperson sell to get the bonus? Use the standard normal table.
+
+```{=latex}
+\vspace{1.0in}
+```

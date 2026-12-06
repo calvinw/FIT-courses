@@ -1,0 +1,149 @@
+---
+format:
+  pdf:
+    geometry:
+      - margin=0.6in
+    fontsize: 10pt
+    include-in-header:
+      text: |
+        \usepackage{enumitem}
+        \usepackage{tikz}
+        \setlist{nosep,leftmargin=*}
+        \setlength{\parskip}{4pt}
+        \setlength{\parindent}{0pt}
+        \pagenumbering{gobble}
+  html:
+    embed-resources: true
+---
+
+# MA222 Review 3 Answers
+
+**1.** Running shoes last a number of miles that is normal with $\mu = 500$ miles and $\sigma = 80$ miles. What proportion of shoes last more than $600$ miles? Sketch the area.
+
+```{=latex}
+\vspace{\baselineskip}
+```
+
+**Answer:** $z = \dfrac{x - \mu}{\sigma} = \dfrac{600 - 500}{80} = 1.25$. Row $1.2$, column $.05$: left tail area $= 0.8944$, so right tail area $= 1.0 - 0.8944 = 0.1056 \approx 11\%$.
+
+```{=latex}
+\vspace{0.45in}
+```
+
+**2.** A pollster surveys a sample of FIT students and makes a $95\%$ confidence interval for the proportion $p$ of all FIT students who shop secondhand. What does $95\%$ confident mean?
+
+A) $95\%$ of all FIT students shop secondhand \
+B) The pollster surveyed exactly $95$ students \
+C) If we took sample after sample and made an interval from each one, about $95\%$ of those intervals would contain $p$ \
+D) $95\%$ of the students in the sample shop secondhand
+
+```{=latex}
+\vspace{\baselineskip}
+```
+
+**Answer:** C. About $95\%$ of the intervals from repeated samples contain $p$. We only get one interval, and we are $95\%$ confident it is one of those.
+
+```{=latex}
+\vspace{0.45in}
+```
+
+**3.** Commute times are normal with $\mu = 40$ minutes and $\sigma = 6$ minutes. What is the chance a commute takes less than $31$ minutes? Sketch the area.
+
+```{=latex}
+\vspace{\baselineskip}
+```
+
+**Answer:** $z = \dfrac{x - \mu}{\sigma} = \dfrac{31 - 40}{6} = -1.50$. Row $-1.5$, column $.00$: left tail area $= 0.0668 \approx 7\%$.
+
+```{=latex}
+\vspace{0.45in}
+```
+
+**4.** In a sample of $n = 250$ shoppers, $150$ say they compare prices online before buying. Find a $95\%$ confidence interval for the proportion of all shoppers who compare prices online. Use $z^* = 1.96$.
+
+```{=latex}
+\vspace{\baselineskip}
+```
+
+**Answer:** $\hat{p} = \dfrac{150}{250} = 0.60$. Standard error $= \sqrt{\dfrac{\hat{p}(1-\hat{p})}{n}} = \sqrt{\dfrac{(0.60)(0.40)}{250}} = 0.0310$. $E = z^* \times \text{standard error} = 1.96(0.0310) = 0.061$. Interval: $(0.60 - 0.061,\ 0.60 + 0.061) = (0.539,\ 0.661)$. We are $95\%$ confident that between $54\%$ and $66\%$ of all shoppers compare prices online.
+
+```{=latex}
+\vspace{0.45in}
+```
+
+**5.** Use the standard normal table. Sketch the area, then find the left tail area for $z = 0.42$.
+
+```{=latex}
+\vspace{\baselineskip}
+```
+
+**Answer:** Row $0.4$, column $.02$: left tail area $= 0.6628 \approx 66\%$.
+
+```{=latex}
+\vspace{0.45in}
+```
+
+**6.** $p = 0.40$ and $n = 96$. What is the mean and the std deviation of the $\hat{p}$ distribution?
+
+```{=latex}
+\vspace{\baselineskip}
+```
+
+**Answer:** Mean $= p = 0.40$. Standard deviation $= \sqrt{\dfrac{p(1-p)}{n}} = \sqrt{\dfrac{(0.40)(0.60)}{96}} = \sqrt{0.0025} = 0.05$.
+
+```{=latex}
+\vspace{0.45in}
+```
+
+**7.** Daily coffee sales at a cafe are normal with $\mu = 180$ cups and $\sigma = 20$ cups. The right tail area for $x = 200$ is $0.1587$. Which statement is correct?
+
+A) About $16\%$ of days sell less than $200$ cups \
+B) About $16\%$ of days sell more than $200$ cups \
+C) The cafe sells exactly $200$ cups on about $16\%$ of days \
+D) About $84\%$ of days sell more than $200$ cups
+
+```{=latex}
+\vspace{\baselineskip}
+```
+
+**Answer:** B. A right tail area is the proportion of days where $x$ is more than $200$: about $16\%$ of days sell more than $200$ cups.
+
+```{=latex}
+\vspace{0.45in}
+```
+
+**8.** $70\%$ of all FIT students own a tablet. In a sample of $n = 40$ students, what is the chance that $60\%$ or less own a tablet? Sketch the area.
+
+```{=latex}
+\vspace{\baselineskip}
+```
+
+**Answer:** Standard deviation $= \sqrt{\dfrac{(0.70)(0.30)}{40}} = 0.0725$. $z = \dfrac{\hat{p} - p}{\sqrt{p(1-p)/n}} = \dfrac{0.60 - 0.70}{0.0725} = -1.38$. Row $-1.3$, column $.08$: left tail area $= 0.0838 \approx 8\%$.
+
+```{=latex}
+\vspace{0.45in}
+```
+
+**9.** Use the standard normal table. Find the z-value that gives a left tail area of $35\%$.
+
+```{=latex}
+\vspace{\baselineskip}
+```
+
+**Answer:** Left tail area $= 0.35$. It is between $0.3483$ and $0.3520$. $0.35 - 0.3483 = 0.0017$ and $0.3520 - 0.35 = 0.0020$, so the closest is $0.3483$, in row $-0.3$, column $.09$. $z = -0.39$.
+
+```{=latex}
+\vspace{0.45in}
+```
+
+**10.** Monthly sales for salespeople are normal with $\mu = \$50{,}000$ and $\sigma = \$8{,}000$. The top $20\%$ of salespeople get a bonus. How much must a salesperson sell to get the bonus? Use the standard normal table.
+
+```{=latex}
+\vspace{\baselineskip}
+```
+
+**Answer:** Right tail area $= 0.20$, so left tail area $= 1.0 - 0.20 = 0.80$. It is between $0.7995$ and $0.8023$; the closest is $0.7995$, in row $0.8$, column $.04$, so $z = 0.84$. $x = \mu + z\sigma = 50{,}000 + 0.84(8{,}000) = \$56{,}720$.
+
+```{=latex}
+\vspace{0.45in}
+```
