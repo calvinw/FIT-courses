@@ -1,0 +1,67 @@
+---
+format:
+  pdf:
+    geometry:
+      - margin=0.6in
+    fontsize: 11pt
+    include-in-header:
+      text: |
+        \setlength{\parskip}{4pt}
+        \setlength{\parindent}{0pt}
+        \pagenumbering{gobble}
+        \usepackage{pdfpages}
+  html:
+    embed-resources: true
+---
+
+# MA321 Quiz 4 Review: Normal Curves and Service Level Answers
+
+Areas come from the standard normal table, with $z$ rounded to 2 decimals.
+
+**1.** Right tail area for $z = 1.35$.
+
+![](review_fig1.png){width=60%}
+
+The table gives the left tail area for $z = 1.35$: 0.9115.
+
+Right tail area $= 1 - 0.9115 =$ **0.0885**
+
+**2.** Change the x-value to a z-value.
+
+$$z = \frac{180 - 200}{25} = -0.80$$
+
+![](review_fig2.png){width=60%}
+
+Chance = left tail area for $z = -0.80$ = **0.2119**, about 21.2%.
+
+**3.** Lost sales happen when demand is more than $Q = 60$:
+
+Mar 62, Jul 66
+
+a) **2 months** had lost sales.
+
+b) 10 of the 12 months had no lost sales. Attained service level $= \frac{10}{12} =$ **0.8333**, about 83.3%.
+
+**4.** a) $z = \frac{Q - \text{mean}}{\sigma} = \frac{60 - 50}{8} = 1.25$
+
+![](review_fig4.png){width=60%}
+
+Predicted service level = left tail area for $z = 1.25$ = **0.8944**, about 89.4%.
+
+b) Chance of lost sales $= 1 - 0.8944 =$ **0.1056**, about 10.6%.
+
+**5.** a) $z = \frac{\text{safety stock}}{\sigma} = \frac{18}{15} =$ **1.20**
+
+b) Service level = left tail area for $z = 1.20$ = **0.8849**, about 88.5%.
+
+![](review_fig5.png){width=60%}
+
+c) $Q = \text{mean} + \text{safety stock} = 120 + 18 =$ **138**
+
+**6.** a) Look inside the table for the area closest to 0.9800: it is 0.9798 at $z =$ **2.05**.
+
+b) Safety stock $= z \times \sigma = 2.05 \times 15 = 30.75$, rounded up to **31** units.
+
+c) $Q = 120 + 31 =$ **151**. Stock to 151 at the start of each month.
+
+![](review_fig6.png){width=60%}
