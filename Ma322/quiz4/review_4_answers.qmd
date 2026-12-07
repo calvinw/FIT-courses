@@ -1,0 +1,305 @@
+---
+format:
+  pdf:
+    geometry:
+      - margin=0.6in
+    fontsize: 11pt
+    include-in-header:
+      text: |
+        \setlength{\parskip}{4pt}
+        \setlength{\parindent}{0pt}
+        \pagenumbering{gobble}
+        \usepackage{tikz}
+  html:
+    embed-resources: true
+---
+
+# MA322 Review 4 Answers
+
+**1.** A classification model made predictions for some data. The actual values and the model's predictions are shown below.
+
+| Actual | Model |
+|:---:|:---:|
+| Yes | Yes |
+| No | Yes |
+| Yes | Yes |
+| No | No |
+| Yes | No |
+| No | Yes |
+| No | No |
+| Yes | Yes |
+
+What is the accuracy of this model?
+
+The model is right in rows 1, 3, 4, 7 and 8: 5 correct out of 8.
+
+Accuracy = correct / total = $5 \div 8$ = **62.5%**
+
+**2.** For the model in problem 1, how many are there of each?
+
+```{=latex}
+\begin{center}
+\renewcommand{\arraystretch}{2}
+\begin{tabular}{|l|p{1.2in}|}
+\hline
+False Positives & 2 \\ \hline
+False Negatives & 1 \\ \hline
+True Positives & 3 \\ \hline
+True Negatives & 2 \\ \hline
+\end{tabular}
+\end{center}
+```
+
+::: {.content-visible when-format="html"}
+```{=html}
+<table style="border-collapse: collapse; margin: 1em auto;">
+<tr><td style="border: 1px solid #000; padding: 10px 14px;">False Positives</td><td style="border: 1px solid #000; width: 120px;">2</td></tr>
+<tr><td style="border: 1px solid #000; padding: 10px 14px;">False Negatives</td><td style="border: 1px solid #000; width: 120px;">1</td></tr>
+<tr><td style="border: 1px solid #000; padding: 10px 14px;">True Positives</td><td style="border: 1px solid #000; width: 120px;">3</td></tr>
+<tr><td style="border: 1px solid #000; padding: 10px 14px;">True Negatives</td><td style="border: 1px solid #000; width: 120px;">2</td></tr>
+</table>
+```
+:::
+
+False positive: the model said Yes, but the actual was No (rows 2 and 6). False negative: the model said No, but the actual was Yes (row 5). True positive: Yes and Yes (rows 1, 3, 8). True negative: No and No (rows 4, 7).
+
+**3.** A bank uses a model to flag credit card purchases as fraud. A "positive" means the model flags the purchase as fraud.
+
+a) What is an example of a false negative?
+
+A purchase made with a stolen card is not flagged, so the fraud goes through.
+
+b) What is an example of a false positive?
+
+A customer's own normal purchase is flagged as fraud, so the card is declined or the customer gets a call.
+
+c) Which is the more serious problem for the bank? Why?
+
+Usually the false negative: the bank loses the money from the fraud and the customer has to deal with the theft. A false positive annoys a customer, but it is easy to fix. Accept either answer if the reason is explained; for example, too many false positives can drive customers to use a different card.
+
+**4.** Here is a set of training data:
+
+| age | channel | product |
+|:---:|:---:|:---:|
+| Young | Online | Zara |
+| Adult | Online | Zara |
+| Young | Store | H&M |
+| Adult | Store | H&M |
+| Young | Store | H&M |
+| Adult | Online | H&M |
+| Young | Online | Zara |
+
+Create the best decision tree by splitting only on channel. Fill in the product for each leaf.
+
+```{=latex}
+\begin{center}
+\begin{tikzpicture}[
+  dec/.style={draw, rounded corners, fill=gray!15, minimum width=2.4cm, minimum height=0.8cm, font=\bfseries},
+  leaf/.style={draw, minimum width=2.4cm, minimum height=0.9cm},
+  lab/.style={fill=white, inner sep=2pt, font=\small}]
+\node[dec] (r) at (0,0) {channel};
+\node[leaf] (a) at (-2.5,-1.8) {Zara};
+\node[leaf] (b) at (2.5,-1.8) {H\&M};
+\draw (r) -- node[lab] {Online} (a);
+\draw (r) -- node[lab] {Store} (b);
+\end{tikzpicture}
+\end{center}
+```
+
+::: {.content-visible when-format="html"}
+```{=html}
+<svg viewBox="0 0 400 150" width="400" style="display:block;margin:1em auto;font-family:sans-serif;font-size:14px">
+  <line x1="200" y1="50" x2="75" y2="98" stroke="#000"/><line x1="200" y1="50" x2="325" y2="98" stroke="#000"/>
+  <rect x="140" y="12" width="120" height="38" rx="6" fill="#e6e6e6" stroke="#000"/><text x="200" y="36" text-anchor="middle" font-weight="bold">channel</text>
+  <rect x="15" y="98" width="120" height="42" fill="#fff" stroke="#000"/>
+  <rect x="265" y="98" width="120" height="42" fill="#fff" stroke="#000"/>
+  <text x="75" y="124" text-anchor="middle">Zara</text><text x="325" y="124" text-anchor="middle">H&amp;M</text>
+  <text x="137" y="78" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="5">Online</text>
+  <text x="263" y="78" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="5">Store</text>
+</svg>
+```
+:::
+
+Online rows: 3 Zara and 1 H&M, so the Online leaf is **Zara**. Store rows: 3 H&M and 0 Zara, so the Store leaf is **H&M**.
+
+**5.** Use this decision tree, which splits on three variables:
+
+```{=latex}
+\begin{center}
+\begin{tikzpicture}[
+  dec/.style={draw, rounded corners, fill=gray!15, minimum width=2.2cm, minimum height=0.8cm, font=\bfseries},
+  leaf/.style={draw, minimum width=2cm, minimum height=0.8cm},
+  lab/.style={fill=white, inner sep=2pt, font=\small}]
+\node[dec] (r) at (0,0) {member};
+\node[leaf] (l1) at (-3,-1.6) {Adidas};
+\node[dec] (age) at (3,-1.6) {age};
+\node[leaf] (l2) at (0.5,-3.2) {Nike};
+\node[dec] (ch) at (5.5,-3.2) {channel};
+\node[leaf] (l3) at (3.5,-4.8) {Nike};
+\node[leaf] (l4) at (7.5,-4.8) {Adidas};
+\draw (r) -- node[lab] {No} (l1);
+\draw (r) -- node[lab] {Yes} (age);
+\draw (age) -- node[lab] {Adult} (l2);
+\draw (age) -- node[lab] {Young} (ch);
+\draw (ch) -- node[lab] {Online} (l3);
+\draw (ch) -- node[lab] {Store} (l4);
+\end{tikzpicture}
+\end{center}
+```
+
+::: {.content-visible when-format="html"}
+```{=html}
+<svg viewBox="0 0 680 320" width="640" style="display:block;margin:1em auto;font-family:sans-serif;font-size:14px">
+  <g stroke="#000">
+    <line x1="225" y1="49" x2="75" y2="101"/><line x1="225" y1="49" x2="375" y2="101"/>
+    <line x1="375" y1="139" x2="250" y2="181"/><line x1="375" y1="139" x2="500" y2="181"/>
+    <line x1="500" y1="219" x2="400" y2="261"/><line x1="500" y1="219" x2="600" y2="261"/>
+  </g>
+  <g stroke="#000" fill="#e6e6e6">
+    <rect x="170" y="11" width="110" height="38" rx="6"/><rect x="320" y="101" width="110" height="38" rx="6"/><rect x="445" y="181" width="110" height="38" rx="6"/>
+  </g>
+  <g stroke="#000" fill="#fff">
+    <rect x="25" y="101" width="100" height="38"/><rect x="200" y="181" width="100" height="38"/>
+    <rect x="350" y="261" width="100" height="38"/><rect x="550" y="261" width="100" height="38"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="225" y="35" font-weight="bold">member</text><text x="375" y="125" font-weight="bold">age</text><text x="500" y="205" font-weight="bold">channel</text>
+    <text x="75" y="125">Adidas</text><text x="250" y="205">Nike</text><text x="400" y="285">Nike</text><text x="600" y="285">Adidas</text>
+  </g>
+  <g text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="5">
+    <text x="150" y="80">No</text><text x="300" y="80">Yes</text>
+    <text x="312" y="165">Adult</text><text x="437" y="165">Young</text>
+    <text x="450" y="245">Online</text><text x="550" y="245">Store</text>
+  </g>
+</svg>
+```
+:::
+
+Evaluate this model on the following testing data. Fill in the model's prediction for each row.
+
+Follow each row down the tree: member No gives Adidas; member Yes and age Adult gives Nike; member Yes, age Young and channel Online gives Nike; member Yes, age Young and channel Store gives Adidas. The model is wrong in rows 2, 5 and 7.
+
+```{=latex}
+\begin{center}
+\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{|c|c|c|c|c|p{1.1in}|}
+\hline
+\textbf{Row} & \textbf{member} & \textbf{age} & \textbf{channel} & \textbf{actual} & \textbf{prediction} \\ \hline
+1 & Yes & Young & Online & Nike & Nike \\ \hline
+2 & Yes & Young & Store & Nike & Adidas \\ \hline
+3 & No & Adult & Online & Adidas & Adidas \\ \hline
+4 & Yes & Adult & Store & Nike & Nike \\ \hline
+5 & No & Young & Online & Nike & Adidas \\ \hline
+6 & Yes & Young & Store & Adidas & Adidas \\ \hline
+7 & Yes & Adult & Online & Adidas & Nike \\ \hline
+8 & No & Young & Store & Adidas & Adidas \\ \hline
+9 & Yes & Young & Online & Nike & Nike \\ \hline
+10 & Yes & Adult & Online & Nike & Nike \\ \hline
+\end{tabular}
+\end{center}
+```
+
+::: {.content-visible when-format="html"}
+```{=html}
+<table style="border-collapse: collapse; margin: 1em auto; text-align: center;">
+<tr><th style="border: 1px solid #000; padding: 6px 12px;">Row</th><th style="border: 1px solid #000; padding: 6px 12px;">member</th><th style="border: 1px solid #000; padding: 6px 12px;">age</th><th style="border: 1px solid #000; padding: 6px 12px;">channel</th><th style="border: 1px solid #000; padding: 6px 12px;">actual</th><th style="border: 1px solid #000; padding: 6px 12px; width: 110px;">prediction</th></tr>
+<tr><td style="border: 1px solid #000; padding: 6px;">1</td><td style="border: 1px solid #000;">Yes</td><td style="border: 1px solid #000;">Young</td><td style="border: 1px solid #000;">Online</td><td style="border: 1px solid #000;">Nike</td><td style="border: 1px solid #000;">Nike</td></tr>
+<tr><td style="border: 1px solid #000; padding: 6px;">2</td><td style="border: 1px solid #000;">Yes</td><td style="border: 1px solid #000;">Young</td><td style="border: 1px solid #000;">Store</td><td style="border: 1px solid #000;">Nike</td><td style="border: 1px solid #000;">Adidas</td></tr>
+<tr><td style="border: 1px solid #000; padding: 6px;">3</td><td style="border: 1px solid #000;">No</td><td style="border: 1px solid #000;">Adult</td><td style="border: 1px solid #000;">Online</td><td style="border: 1px solid #000;">Adidas</td><td style="border: 1px solid #000;">Adidas</td></tr>
+<tr><td style="border: 1px solid #000; padding: 6px;">4</td><td style="border: 1px solid #000;">Yes</td><td style="border: 1px solid #000;">Adult</td><td style="border: 1px solid #000;">Store</td><td style="border: 1px solid #000;">Nike</td><td style="border: 1px solid #000;">Nike</td></tr>
+<tr><td style="border: 1px solid #000; padding: 6px;">5</td><td style="border: 1px solid #000;">No</td><td style="border: 1px solid #000;">Young</td><td style="border: 1px solid #000;">Online</td><td style="border: 1px solid #000;">Nike</td><td style="border: 1px solid #000;">Adidas</td></tr>
+<tr><td style="border: 1px solid #000; padding: 6px;">6</td><td style="border: 1px solid #000;">Yes</td><td style="border: 1px solid #000;">Young</td><td style="border: 1px solid #000;">Store</td><td style="border: 1px solid #000;">Adidas</td><td style="border: 1px solid #000;">Adidas</td></tr>
+<tr><td style="border: 1px solid #000; padding: 6px;">7</td><td style="border: 1px solid #000;">Yes</td><td style="border: 1px solid #000;">Adult</td><td style="border: 1px solid #000;">Online</td><td style="border: 1px solid #000;">Adidas</td><td style="border: 1px solid #000;">Nike</td></tr>
+<tr><td style="border: 1px solid #000; padding: 6px;">8</td><td style="border: 1px solid #000;">No</td><td style="border: 1px solid #000;">Young</td><td style="border: 1px solid #000;">Store</td><td style="border: 1px solid #000;">Adidas</td><td style="border: 1px solid #000;">Adidas</td></tr>
+<tr><td style="border: 1px solid #000; padding: 6px;">9</td><td style="border: 1px solid #000;">Yes</td><td style="border: 1px solid #000;">Young</td><td style="border: 1px solid #000;">Online</td><td style="border: 1px solid #000;">Nike</td><td style="border: 1px solid #000;">Nike</td></tr>
+<tr><td style="border: 1px solid #000; padding: 6px;">10</td><td style="border: 1px solid #000;">Yes</td><td style="border: 1px solid #000;">Adult</td><td style="border: 1px solid #000;">Online</td><td style="border: 1px solid #000;">Nike</td><td style="border: 1px solid #000;">Nike</td></tr>
+</table>
+```
+:::
+
+a) Build the confusion matrix for the model on this testing data.
+
+```{=latex}
+\begin{center}
+\renewcommand{\arraystretch}{2.2}
+\begin{tabular}{|l|l|p{1.1in}|p{1.1in}|}
+\hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Predicted}} \\ \cline{3-4}
+\multicolumn{2}{|c|}{} & \textbf{Nike} & \textbf{Adidas} \\ \hline
+\textbf{Actual} & \textbf{Nike} & 4 & 2 \\ \cline{2-4}
+ & \textbf{Adidas} & 1 & 3 \\ \hline
+\end{tabular}
+\end{center}
+```
+
+::: {.content-visible when-format="html"}
+```{=html}
+<table style="border-collapse: collapse; margin: 1em auto; text-align: center;">
+<tr><td colspan="2" rowspan="2" style="border: 1px solid #000;"></td><th colspan="2" style="border: 1px solid #000; padding: 6px 14px;">Predicted</th></tr>
+<tr><th style="border: 1px solid #000; padding: 6px 14px; width: 110px;">Nike</th><th style="border: 1px solid #000; padding: 6px 14px; width: 110px;">Adidas</th></tr>
+<tr><th rowspan="2" style="border: 1px solid #000; padding: 6px 14px;">Actual</th><th style="border: 1px solid #000; padding: 14px;">Nike</th><td style="border: 1px solid #000;">4</td><td style="border: 1px solid #000;">2</td></tr>
+<tr><th style="border: 1px solid #000; padding: 14px;">Adidas</th><td style="border: 1px solid #000;">1</td><td style="border: 1px solid #000;">3</td></tr>
+</table>
+```
+:::
+
+b) What is the accuracy of this model on the testing data?
+
+The correct predictions are on the diagonal: 4 + 3 = 7 out of 10.
+
+Accuracy = correct / total = $7 \div 10$ = **70%**
+
+```{=latex}
+\newpage
+```
+
+**6.** Here is a set of training data, already sorted by income, and within each income group sorted by channel:
+
+| Row | income | channel | product |
+|:-:|:-:|:-:|:-:|
+| 1 | high | Online | Levi |
+| 2 | high | Online | Wrangler |
+| 3 | high | Online | Levi |
+| 4 | high | Store | Wrangler |
+| 5 | high | Store | Wrangler |
+| 6 | low | Online | Wrangler |
+| 7 | low | Online | Levi |
+| 8 | low | Online | Wrangler |
+| 9 | low | Store | Levi |
+| 10 | low | Store | Levi |
+| 11 | low | Store | Wrangler |
+| 12 | low | Store | Levi |
+
+a) Look at the two income groups. Use the most common product in each group to build a decision tree that splits only on income. How many training rows does it get right?
+
+high: 3 Wrangler, 2 Levi, so the high leaf is **Wrangler**. low: 4 Levi, 3 Wrangler, so the low leaf is **Levi**. The tree gets **7 of 12** training rows right.
+
+b) Now look within each income group at the two channel groups. Use the most common product in each of the four groups to build a tree that splits on income and then on channel. How many training rows does it get right?
+
+| income | channel | counts | leaf |
+|:-:|:-:|:-:|:-:|
+| high | Online | 2 Levi, 1 Wrangler | **Levi** |
+| high | Store | 2 Wrangler | **Wrangler** |
+| low | Online | 2 Wrangler, 1 Levi | **Wrangler** |
+| low | Store | 3 Levi, 1 Wrangler | **Levi** |
+
+The tree gets 2 + 2 + 2 + 3 = **9 of 12** training rows right.
+
+c) Evaluate both trees on this testing data and give the accuracy of each.
+
+| income | channel | actual | income-only tree | income-then-channel tree |
+|:-:|:-:|:-:|:-:|:-:|
+| high | Online | Levi | Wrangler | Levi |
+| high | Store | Wrangler | Wrangler | Wrangler |
+| low | Online | Wrangler | Levi | Wrangler |
+| low | Store | Levi | Levi | Levi |
+| high | Online | Wrangler | Wrangler | Levi |
+| low | Store | Wrangler | Levi | Levi |
+
+Income-only tree: 3 correct out of 6. Accuracy = $3 \div 6$ = **50%**
+
+Income-then-channel tree: 4 correct out of 6. Accuracy = $4 \div 6 \approx$ **66.7%**
+
+d) Which is the best model? Why?
+
+The **income-then-channel tree**, because it has the higher accuracy on the testing data. We pick the best model by its testing accuracy: a deeper tree always does at least as well on its own training data, so only new data shows which model really predicts better.
