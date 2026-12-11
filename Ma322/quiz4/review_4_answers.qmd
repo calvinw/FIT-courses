@@ -33,7 +33,7 @@ What is the accuracy of this model?
 
 The model is right in rows 1, 3, 4, 7 and 8: 5 correct out of 8.
 
-Accuracy = correct / total = $5 \div 8$ = **62.5%**
+$$\text{accuracy} = \frac{\text{correct}}{\text{total}} = \frac{5}{8} = \mathbf{62.5\%}$$
 
 **2.** For the model in problem 1, how many are there of each?
 
@@ -247,7 +247,7 @@ b) What is the accuracy of this model on the testing data?
 
 The correct predictions are on the diagonal: 4 + 3 = 7 out of 10.
 
-Accuracy = correct / total = $7 \div 10$ = **70%**
+$$\text{accuracy} = \frac{\text{correct}}{\text{total}} = \frac{7}{10} = \mathbf{70\%}$$
 
 ```{=latex}
 \newpage
@@ -296,9 +296,13 @@ c) Evaluate both trees on this testing data and give the accuracy of each.
 | high | Online | Wrangler | Wrangler | Levi |
 | low | Store | Wrangler | Levi | Levi |
 
-Income-only tree: 3 correct out of 6. Accuracy = $3 \div 6$ = **50%**
+Income-only tree: 3 correct out of 6.
 
-Income-then-channel tree: 4 correct out of 6. Accuracy = $4 \div 6 \approx$ **66.7%**
+$$\text{accuracy} = \frac{3}{6} = \mathbf{50\%}$$
+
+Income-then-channel tree: 4 correct out of 6.
+
+$$\text{accuracy} = \frac{4}{6} \approx \mathbf{66.7\%}$$
 
 d) Which is the best model? Why?
 

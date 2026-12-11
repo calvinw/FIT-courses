@@ -117,6 +117,22 @@ c) What $Q$ should the store stock to at the start of each month?
 
 
 
+---
+
+**Formulas**
+
+$$
+\begin{aligned}
+z &= \dfrac{Q - \text{mean}}{\sigma} \\[6pt]
+\text{service level} &= \text{NORMSDIST}(z) \\[6pt]
+\text{chance of lost sales} &= 1 - \text{NORMSDIST}(z) \\[6pt]
+z &= \text{NORMSINV}(\text{service level}) \\[6pt]
+\text{safety stock} &= z \times \sigma \\[6pt]
+Q &= \text{mean} + \text{safety stock}
+\end{aligned}
+$$
+
+
 ::: {.content-visible when-format="pdf"}
 ```{=latex}
 \includepdf{ztable.pdf}

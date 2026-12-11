@@ -2385,6 +2385,18 @@ window.Quarto = {
 <ol start="3" type="a">
 <li>What <span class="math inline">\(Q\)</span> should the store stock to at the start of each month?</li>
 </ol>
+<hr>
+<p><strong>Formulas</strong></p>
+<p><span class="math display">\[
+\begin{aligned}
+z &amp;= \dfrac{Q - \text{mean}}{\sigma} \\[6pt]
+\text{service level} &amp;= \text{NORMSDIST}(z) \\[6pt]
+\text{chance of lost sales} &amp;= 1 - \text{NORMSDIST}(z) \\[6pt]
+z &amp;= \text{NORMSINV}(\text{service level}) \\[6pt]
+\text{safety stock} &amp;= z \times \sigma \\[6pt]
+Q &amp;= \text{mean} + \text{safety stock}
+\end{aligned}
+\]</span></p>
 <style>
 .ztable { font-family: Helvetica, Arial, sans-serif; margin: 0; color: #000; }
 .ztable header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
