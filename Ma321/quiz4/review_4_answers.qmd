@@ -60,19 +60,19 @@ b) Chance of lost sales:
 
 $$\text{chance of lost sales} = 1 - 0.8944 = \mathbf{0.1056} \approx 10.6\%$$
 
-**5.** a) Service factor:
+**5.** a) The store stocks to:
 
-$$z = \frac{\text{safety stock}}{\sigma} = \frac{18}{15} = \mathbf{1.20}$$
+$$Q = \text{mean} + \text{safety stock} = 120 + 18 = \mathbf{138}$$
 
-b) Service level = left tail area for $z = 1.20$:
+b) Service factor:
+
+$$z = \frac{x - \mu}{\sigma} = \frac{Q - \mu}{\sigma} = \frac{138 - 120}{15} = \mathbf{1.20}$$
+
+c) Service level = left tail area for $z = 1.20$:
 
 $$\text{service level} = \mathbf{0.8849} \approx 88.5\%$$
 
 ![](review_fig5.png){width=60%}
-
-c) The store stocks to:
-
-$$Q = \text{mean} + \text{safety stock} = 120 + 18 = \mathbf{138}$$
 
 **6.** a) Look inside the table for the area closest to 0.9800: it is 0.9798 at $z =$ **2.05**.
 

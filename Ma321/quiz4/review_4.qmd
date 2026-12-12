@@ -86,17 +86,17 @@ b) What is the chance of lost sales in a month?
 
 **5.** Monthly demand for sweaters is normal with mean 120 and standard deviation 15. The store keeps 18 units of safety stock.
 
-a) What is the service factor $z$?
+a) What $Q$ does the store stock to?
 ```{=latex}
 \vspace{0.5in}
 ```
-b) What service level does this safety stock give?
+b) What is the service factor $z$?
+```{=latex}
+\vspace{0.5in}
+```
+c) What service level does this safety stock give?
 ```{=latex}
 \vspace{0.6in}
-```
-c) What $Q$ does the store stock to?
-```{=latex}
-\vspace{0.5in}
 ```
 
 
