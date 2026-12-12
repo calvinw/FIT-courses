@@ -285,6 +285,59 @@ b) Now look within each income group at the two channel groups. Use the most com
 
 The tree gets 2 + 2 + 2 + 3 = **9 of 12** training rows right.
 
+```{=latex}
+\begin{center}
+\begin{tikzpicture}[
+  dec/.style={draw, rounded corners, fill=gray!15, minimum width=2.2cm, minimum height=0.8cm, font=\bfseries},
+  leaf/.style={draw, minimum width=2.2cm, minimum height=0.8cm},
+  lab/.style={fill=white, inner sep=2pt, font=\small}]
+\node[dec] (r) at (0,0) {income};
+\node[dec] (h) at (-3.5,-1.6) {channel};
+\node[dec] (l) at (3.5,-1.6) {channel};
+\node[leaf] (h1) at (-5.2,-3.2) {Levi};
+\node[leaf] (h2) at (-1.8,-3.2) {Wrangler};
+\node[leaf] (l1) at (1.8,-3.2) {Wrangler};
+\node[leaf] (l2) at (5.2,-3.2) {Levi};
+\draw (r) -- node[lab] {high} (h);
+\draw (r) -- node[lab] {low} (l);
+\draw (h) -- node[lab] {Online} (h1);
+\draw (h) -- node[lab] {Store} (h2);
+\draw (l) -- node[lab] {Online} (l1);
+\draw (l) -- node[lab] {Store} (l2);
+\end{tikzpicture}
+\end{center}
+```
+
+::: {.content-visible when-format="html"}
+<svg viewBox="0 0 680 240" width="640" style="display:block;margin:1em auto;font-family:sans-serif;font-size:14px">
+  <g stroke="#000">
+    <line x1="340" y1="50" x2="170" y2="100"/><line x1="340" y1="50" x2="510" y2="100"/>
+    <line x1="170" y1="138" x2="85" y2="188"/><line x1="170" y1="138" x2="255" y2="188"/>
+    <line x1="510" y1="138" x2="425" y2="188"/><line x1="510" y1="138" x2="595" y2="188"/>
+  </g>
+  <g stroke="#000" fill="#e6e6e6">
+    <rect x="280" y="12" width="120" height="38" rx="6"/><rect x="110" y="100" width="120" height="38" rx="6"/><rect x="450" y="100" width="120" height="38" rx="6"/>
+  </g>
+  <g stroke="#000" fill="#fff">
+    <rect x="25" y="188" width="120" height="38"/><rect x="195" y="188" width="120" height="38"/>
+    <rect x="365" y="188" width="120" height="38"/><rect x="535" y="188" width="120" height="38"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="340" y="36" font-weight="bold">income</text><text x="170" y="124" font-weight="bold">channel</text><text x="510" y="124" font-weight="bold">channel</text>
+    <text x="85" y="212">Levi</text><text x="255" y="212">Wrangler</text><text x="425" y="212">Wrangler</text><text x="595" y="212">Levi</text>
+  </g>
+  <g text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="5">
+    <text x="255" y="80">high</text><text x="425" y="80">low</text>
+    <text x="127" y="168">Online</text><text x="213" y="168">Store</text>
+    <text x="467" y="168">Online</text><text x="553" y="168">Store</text>
+  </g>
+</svg>
+:::
+
+```{=latex}
+\newpage
+```
+
 c) Evaluate both trees on this testing data and give the accuracy of each.
 
 | income | channel | actual | income-only tree | income-then-channel tree |
