@@ -1,0 +1,73 @@
+---
+title: "CS211: Dolt Database Assignments"
+format:
+  html:
+    toc: true
+    embed-resources: true
+---
+
+Everything for the Dolt databases part of the course, in the order we work
+through it: set up DoltHub, build databases from starter scripts, query them
+with AI, then work with Dolt from a codespace with an agent.
+
+## 1. Getting Started with DoltHub
+
+DoltHub is where we store our databases.
+
+- Watch the [Intro to Dolt Databases](https://youtube.com/playlist?list=PL3miIiuTRI6f2xpBWl-ezjv6a5FKSOfSd) video playlist.
+- Watch [Dolt Databases and the SQL Editor](https://www.youtube.com/playlist?list=PLLmvdD1XPeXQ).
+- Make a free account at [DoltHub](https://www.dolthub.com/) and send me your
+  user name.
+
+## 2. Building Databases from Starter Scripts
+
+For each database: go to your [DoltHub profile](https://www.dolthub.com/profile),
+choose **Create Database**, give it a name (for example `my-engagement`), then
+paste each snippet from the scripts page into the database's query editor.
+
+| Database | Starter scripts |
+|---|---|
+| Engagement | [Engagement Database: Starter SQL Scripts](lectures/engagement-database-scripts.html) |
+| Books | [Books Database: Starter SQL Scripts](lectures/books-database-scripts.html) |
+| Coffee Shop | [Coffee Shop Database: Starter SQL Scripts](lectures/coffee-shop-database-scripts.html) |
+| Fashion Boutique | [Fashion Boutique Database: Starter SQL Scripts](lectures/fashion-boutique-database-scripts.html) |
+| Retail Orders | [Retail Orders Database: Starter SQL Scripts](lectures/retail-orders-database-scripts.html) |
+| Retail Orders (channels) | [Retail Orders Database: Adding Sales Channels](lectures/retail-orders-channels-scripts.html) |
+
+**Homework (10/20 or 11/21):** make sure you have your own copy of the
+[Engagement database](lectures/engagement-database-scripts.html). You only need
+the 3 tables, not the views.
+
+## 3. Querying Databases with AI (In Class)
+
+| Exercise | What you do |
+|---|---|
+| [Engagement: Queries with AI](exercises/InClassEngagementByAI.html) | Queries |
+| [Books: Queries with AI](exercises/InClassBooksByAI.html) | Queries |
+| [Coffee Shop: Queries with AI](exercises/InClassCoffeeShopByAI.html) | Queries |
+| [Omnichannel: Queries with AI](exercises/InClassOmnichannelByAI.html) | Queries |
+| [Retail Orders: Queries by Hand](exercises/InClassRetailOrdersByHand.html) | Queries written by hand |
+| [Retail Orders: Views with AI](exercises/InClassRetailOrdersByAI.html) | Views |
+| [Dress Assortment: Views with AI](exercises/InClassDressAssortmentByAI.html) | Views |
+
+## 4. Dolt Guides
+
+- [Creating Dolt Databases with LLMs](lectures/dolt-database-creation-guide.html)
+- [Dolt Branches and LLMs](lectures/dolt-branches-and-llms.html)
+- [Database Summary](lectures/databases-summary.html)
+
+## 5. Codespaces and Dolt Databases
+
+1. Open the [dolt-codespace](https://github.com/calvinw/dolt-codespace)
+   template, choose **Use this template**, and create a GitHub repo from it.
+2. Start a codespace on `main` for your new repo.
+3. Work through the examples:
+
+| Example | Topic |
+|---|---|
+| [make-your-own-database](https://github.com/calvinw/dolt-codespace/blob/main/make-your-own-database/README-make-your-own-database.md) | **Start here.** Make your own database with the agent; also sets up Dolt and your DoltHub login |
+| [retail-orders](https://github.com/calvinw/dolt-codespace/blob/main/retail-orders/README-retail-orders.md) | An agent builds the Retail Orders database and pushes it to DoltHub |
+| [sales-csv-data](https://github.com/calvinw/dolt-codespace/blob/main/sales-csv-data/README-sales-csv-data.md) | Design a store sales database from one big CSV export |
+| [excel-to-database](https://github.com/calvinw/dolt-codespace/blob/main/excel-to-database/README-excel-to-database.md) | Turn a boutique's Excel workbook into a database |
+| [dolt-branches](https://github.com/calvinw/dolt-codespace/blob/main/dolt-branches/README-dolt-branches.md) | Try a price increase on a branch |
+| [company-analysis](https://github.com/calvinw/dolt-codespace/blob/main/company-analysis/README-company-analysis.md) | Analyze retail companies in the BusMgmtBenchmarks database |
